@@ -1,0 +1,6 @@
+pytorch-lightning==2.2.5
+omegaconf==2.3.0
+nerfacc==0.3.3
+opencv-python-headless>=4.8
+prettytable>=3.9
+trimesh>=4.0

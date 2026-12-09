@@ -1,0 +1,4 @@
+# Windows/Linux CPU-only local packaging. No Hub login/upload dependencies.
+numpy==2.2.6
+scipy==1.15.3
+filelock>=3.0

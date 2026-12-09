@@ -1,0 +1,2 @@
+-r ../training_common.txt
+nerfacc==0.5.3

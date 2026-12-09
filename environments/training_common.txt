@@ -1,0 +1,16 @@
+# Shared numerical/runtime packages from the retained RTX3080 environments.
+# Install the matching PyTorch/CUDA build before these requirements.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.9
+h5py==3.16.0
+imageio==2.37.3
+imgviz==2.1.0
+tqdm==4.68.4
+scikit-image==0.25.2
+lpips==0.1.4
+tensorboard==2.21.0
+configargparse==1.7.5
+PyYAML==6.0.3
+filelock>=3.0

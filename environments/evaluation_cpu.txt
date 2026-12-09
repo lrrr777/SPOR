@@ -1,0 +1,11 @@
+# Versions used for the local CPU evaluation. Install a platform-appropriate
+# PyTorch 2.7.1 build separately if the default wheel is not suitable.
+numpy==2.2.6
+scipy==1.15.3
+torch==2.7.1
+PyYAML==6.0.3
+configargparse==1.7.5
+filelock>=3.0
+torchvision==0.22.1
+scikit-image==0.25.2
+lpips==0.1.4

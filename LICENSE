@@ -1,0 +1,17 @@
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+Copyright (c) 2026 SPOR contributors.
+
+Except for the third-party components described below, the original SPOR
+contributions in this repository are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+License deed: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal terms: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+Third-party components retain their own licenses and copyright notices.
+In particular, vendor/ and any code adapted from the upstream baseline
+projects remain subject to their upstream terms. See THIRD_PARTY_NOTICES.md
+and LICENSES/. This notice does not relicense third-party components.
+
+The dataset is distributed separately with its own license notice.
