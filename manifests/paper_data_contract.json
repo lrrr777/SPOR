@@ -1,0 +1,2041 @@
+{
+  "version": "paper-v2-livox-20261208",
+  "scenes": {
+    "scene_001": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781595376831194",
+        "RawDataHistogramMap_frame_0_1781595440344774",
+        "RawDataHistogramMap_frame_0_1781595492680481",
+        "RawDataHistogramMap_frame_0_1781595546833862",
+        "RawDataHistogramMap_frame_0_1781595632928679",
+        "RawDataHistogramMap_frame_0_1781595679751583"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781595412268809",
+        "RawDataHistogramMap_frame_0_1781595464586395",
+        "RawDataHistogramMap_frame_0_1781595522592234",
+        "RawDataHistogramMap_frame_0_1781595599339997",
+        "RawDataHistogramMap_frame_0_1781595657167215",
+        "RawDataHistogramMap_frame_0_1781595700305508"
+      ],
+      "train_poses": "3a5a7be805e7dc196061af3717dbb4d28e3844739d0194533e3beacb388767fe",
+      "test_poses": "c43311cbf0c5556e1aa3fc5aa40fb5ea81247f370f181e78c5f543f401ecfda4",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_002": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781598064011827",
+        "RawDataHistogramMap_frame_0_1781598110818824",
+        "RawDataHistogramMap_frame_0_1781598163332959",
+        "RawDataHistogramMap_frame_0_1781598211983826",
+        "RawDataHistogramMap_frame_0_1781598260626707",
+        "RawDataHistogramMap_frame_0_1781598309285551",
+        "RawDataHistogramMap_frame_0_1781598358125164",
+        "RawDataHistogramMap_frame_0_1781598412650875",
+        "RawDataHistogramMap_frame_0_1781598459452735",
+        "RawDataHistogramMap_frame_0_1781598509942545",
+        "RawDataHistogramMap_frame_0_1781598562453462",
+        "RawDataHistogramMap_frame_0_1781598628170363",
+        "RawDataHistogramMap_frame_0_1781598684545072",
+        "RawDataHistogramMap_frame_0_1781598733182859"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781598086414646",
+        "RawDataHistogramMap_frame_0_1781598139099355",
+        "RawDataHistogramMap_frame_0_1781598189402518",
+        "RawDataHistogramMap_frame_0_1781598236401095",
+        "RawDataHistogramMap_frame_0_1781598283215850",
+        "RawDataHistogramMap_frame_0_1781598335538608",
+        "RawDataHistogramMap_frame_0_1781598380517710",
+        "RawDataHistogramMap_frame_0_1781598437062803",
+        "RawDataHistogramMap_frame_0_1781598485713757",
+        "RawDataHistogramMap_frame_0_1781598532528813",
+        "RawDataHistogramMap_frame_0_1781598590731046",
+        "RawDataHistogramMap_frame_0_1781598656450678",
+        "RawDataHistogramMap_frame_0_1781598708765618"
+      ],
+      "train_poses": "4ec8a171ff476794f69eac56aa76538d3c696d4324bd41439778d6dd6b7ca28b",
+      "test_poses": "3eec6c70ecc95ecab2f91b3dd22557322f4cc1a747cad5ab5aea8cd080e29c55",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_003": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781600879889758",
+        "RawDataHistogramMap_frame_0_1781600934410146",
+        "RawDataHistogramMap_frame_0_1781600988744522",
+        "RawDataHistogramMap_frame_0_1781601037578852",
+        "RawDataHistogramMap_frame_0_1781601095592702",
+        "RawDataHistogramMap_frame_0_1781601140582720",
+        "RawDataHistogramMap_frame_0_1781601200605132",
+        "RawDataHistogramMap_frame_0_1781601260462890",
+        "RawDataHistogramMap_frame_0_1781601307270066",
+        "RawDataHistogramMap_frame_0_1781601359784071",
+        "RawDataHistogramMap_frame_0_1781601414129542"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781600909801519",
+        "RawDataHistogramMap_frame_0_1781600960663373",
+        "RawDataHistogramMap_frame_0_1781601015005216",
+        "RawDataHistogramMap_frame_0_1781601067516841",
+        "RawDataHistogramMap_frame_0_1781601118186579",
+        "RawDataHistogramMap_frame_0_1781601176379246",
+        "RawDataHistogramMap_frame_0_1781601228702027",
+        "RawDataHistogramMap_frame_0_1781601286715970",
+        "RawDataHistogramMap_frame_0_1781601331695071",
+        "RawDataHistogramMap_frame_0_1781601387873003",
+        "RawDataHistogramMap_frame_0_1781601444056160"
+      ],
+      "train_poses": "58c2a66f5eb7fb320284b44a2bdd792ad9ae92be4cebe3edfc4c44533bee98a2",
+      "test_poses": "8eca712162dac33ff27aeeb77cf218bacb4520a3b122a66eade0b0c82401381a",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_004": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781602630567435",
+        "RawDataHistogramMap_frame_0_1781602711521966",
+        "RawDataHistogramMap_frame_0_1781602781469134",
+        "RawDataHistogramMap_frame_0_1781602949433892",
+        "RawDataHistogramMap_frame_0_1781603011481606",
+        "RawDataHistogramMap_frame_0_1781603073718003",
+        "RawDataHistogramMap_frame_0_1781603128427462",
+        "RawDataHistogramMap_frame_0_1781603188649125",
+        "RawDataHistogramMap_frame_0_1781603241522942",
+        "RawDataHistogramMap_frame_0_1781603292558895"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781602683260376",
+        "RawDataHistogramMap_frame_0_1781602751184886",
+        "RawDataHistogramMap_frame_0_1781602813605055",
+        "RawDataHistogramMap_frame_0_1781602913628928",
+        "RawDataHistogramMap_frame_0_1781602981373156",
+        "RawDataHistogramMap_frame_0_1781603039759391",
+        "RawDataHistogramMap_frame_0_1781603101995499",
+        "RawDataHistogramMap_frame_0_1781603158528045",
+        "RawDataHistogramMap_frame_0_1781603216921763",
+        "RawDataHistogramMap_frame_0_1781603266123762"
+      ],
+      "train_poses": "652d444bf13bff6f113daa3c151c23a7d0244a5ae44e8f0e243543a2891e7a2e",
+      "test_poses": "ff11ab56cd97a320ddd67ee4ab1932c4d2a4c8fe5d3d7fa9441f144a892efce5",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_005": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781603547380959",
+        "RawDataHistogramMap_frame_0_1781603600065844",
+        "RawDataHistogramMap_frame_0_1781603660654784",
+        "RawDataHistogramMap_frame_0_1781603721234484",
+        "RawDataHistogramMap_frame_0_1781603774100008",
+        "RawDataHistogramMap_frame_0_1781603821290056",
+        "RawDataHistogramMap_frame_0_1781603870495575",
+        "RawDataHistogramMap_frame_0_1781603927212787",
+        "RawDataHistogramMap_frame_0_1781604008554120",
+        "RawDataHistogramMap_frame_0_1781604059771574",
+        "RawDataHistogramMap_frame_0_1781604110814129",
+        "RawDataHistogramMap_frame_0_1781604160002926",
+        "RawDataHistogramMap_frame_0_1781604212876401"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781603575640933",
+        "RawDataHistogramMap_frame_0_1781603630541691",
+        "RawDataHistogramMap_frame_0_1781603692965909",
+        "RawDataHistogramMap_frame_0_1781603749504221",
+        "RawDataHistogramMap_frame_0_1781603798708957",
+        "RawDataHistogramMap_frame_0_1781603845890920",
+        "RawDataHistogramMap_frame_0_1781603896737083",
+        "RawDataHistogramMap_frame_0_1781603978258180",
+        "RawDataHistogramMap_frame_0_1781604033333655",
+        "RawDataHistogramMap_frame_0_1781604084372386",
+        "RawDataHistogramMap_frame_0_1781604135409827",
+        "RawDataHistogramMap_frame_0_1781604186448315"
+      ],
+      "train_poses": "f7ea3cfa02b5edb3e16ad7a7349e9c5d2edc1c1c1a77752918f813032aae60ec",
+      "test_poses": "4337108d7bf8d2c29468a51f994e16e80410b56f43b2147a5e8964671cde10ee",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_006": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781665825268836",
+        "RawDataHistogramMap_frame_0_1781666201072075",
+        "RawDataHistogramMap_frame_0_1781667556508607",
+        "RawDataHistogramMap_frame_0_1781667626818235",
+        "RawDataHistogramMap_frame_0_1781667674184191",
+        "RawDataHistogramMap_frame_0_1781667729252874",
+        "RawDataHistogramMap_frame_0_1781667799750917",
+        "RawDataHistogramMap_frame_0_1781667852808063",
+        "RawDataHistogramMap_frame_0_1781667911740045",
+        "RawDataHistogramMap_frame_0_1781667961125346",
+        "RawDataHistogramMap_frame_0_1781668035119503",
+        "RawDataHistogramMap_frame_0_1781668128198686",
+        "RawDataHistogramMap_frame_0_1781668183459027",
+        "RawDataHistogramMap_frame_0_1781668255609281"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781665830960112",
+        "RawDataHistogramMap_frame_0_1781666225491363",
+        "RawDataHistogramMap_frame_0_1781667600197940",
+        "RawDataHistogramMap_frame_0_1781667651419044",
+        "RawDataHistogramMap_frame_0_1781667700804533",
+        "RawDataHistogramMap_frame_0_1781667774979531",
+        "RawDataHistogramMap_frame_0_1781667822523643",
+        "RawDataHistogramMap_frame_0_1781667883291509",
+        "RawDataHistogramMap_frame_0_1781667936348642",
+        "RawDataHistogramMap_frame_0_1781667991430044",
+        "RawDataHistogramMap_frame_0_1781668097898899",
+        "RawDataHistogramMap_frame_0_1781668156655193",
+        "RawDataHistogramMap_frame_0_1781668217609530",
+        "RawDataHistogramMap_frame_0_1781668284070766"
+      ],
+      "train_poses": "fec1039f48a115a1638f8f5e0189bc705b24e3e8edfdb14c30bd7c7bd92002cf",
+      "test_poses": "4d736f09ad54e3b4295a041765f97797710a9433afb7cf0d7e9e2a476e47e44b",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_007": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781669119985010",
+        "RawDataHistogramMap_frame_0_1781669170838374",
+        "RawDataHistogramMap_frame_0_1781669223528264",
+        "RawDataHistogramMap_frame_0_1781669334599440",
+        "RawDataHistogramMap_frame_0_1781669446037584",
+        "RawDataHistogramMap_frame_0_1781669513957544",
+        "RawDataHistogramMap_frame_0_1781669585748492",
+        "RawDataHistogramMap_frame_0_1781669665058810",
+        "RawDataHistogramMap_frame_0_1781669730967043",
+        "RawDataHistogramMap_frame_0_1781669802933892",
+        "RawDataHistogramMap_frame_0_1781669867193054"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781669148261661",
+        "RawDataHistogramMap_frame_0_1781669202787418",
+        "RawDataHistogramMap_frame_0_1781669293113540",
+        "RawDataHistogramMap_frame_0_1781669415929114",
+        "RawDataHistogramMap_frame_0_1781669476146151",
+        "RawDataHistogramMap_frame_0_1781669553612634",
+        "RawDataHistogramMap_frame_0_1781669629067556",
+        "RawDataHistogramMap_frame_0_1781669697003162",
+        "RawDataHistogramMap_frame_0_1781669761256350",
+        "RawDataHistogramMap_frame_0_1781669833034511",
+        "RawDataHistogramMap_frame_0_1781669905001251"
+      ],
+      "train_poses": "6836835a8273d4ab9b5f002fcb8a88e00cbbbc6bb00e88d388854e49cb296fa6",
+      "test_poses": "a6f5687f3050199c77daf9205ba099c76431e9e1a64a5e0acc2a99cb28f228bd",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_008": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781670240420799",
+        "RawDataHistogramMap_frame_0_1781670289260123",
+        "RawDataHistogramMap_frame_0_1781670332762848",
+        "RawDataHistogramMap_frame_0_1781670379952791",
+        "RawDataHistogramMap_frame_0_1781670425107901",
+        "RawDataHistogramMap_frame_0_1781670479825150",
+        "RawDataHistogramMap_frame_0_1781670534901469",
+        "RawDataHistogramMap_frame_0_1781670582084002",
+        "RawDataHistogramMap_frame_0_1781670633113728",
+        "RawDataHistogramMap_frame_0_1781670699210727",
+        "RawDataHistogramMap_frame_0_1781670757958978"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781670264835116",
+        "RawDataHistogramMap_frame_0_1781670310008816",
+        "RawDataHistogramMap_frame_0_1781670355344261",
+        "RawDataHistogramMap_frame_0_1781670400698429",
+        "RawDataHistogramMap_frame_0_1781670447697193",
+        "RawDataHistogramMap_frame_0_1781670502595230",
+        "RawDataHistogramMap_frame_0_1781670559502518",
+        "RawDataHistogramMap_frame_0_1781670606689533",
+        "RawDataHistogramMap_frame_0_1781670670940641",
+        "RawDataHistogramMap_frame_0_1781670727674842",
+        "RawDataHistogramMap_frame_0_1781670782562684"
+      ],
+      "train_poses": "eaeb977822fef7183e11350ca35d46e11a662629aaa408b3216509030a3adf55",
+      "test_poses": "c761ad44d297b329ce83b739304c4195025da90446adf4901858d69d745e11f9",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_009": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781676134255145",
+        "RawDataHistogramMap_frame_0_1781676178864417",
+        "RawDataHistogramMap_frame_0_1781676227518042",
+        "RawDataHistogramMap_frame_0_1781676280024333",
+        "RawDataHistogramMap_frame_0_1781676340057443",
+        "RawDataHistogramMap_frame_0_1781676385212455",
+        "RawDataHistogramMap_frame_0_1781676430387928",
+        "RawDataHistogramMap_frame_0_1781676552652673",
+        "RawDataHistogramMap_frame_0_1781676605347451",
+        "RawDataHistogramMap_frame_0_1781676663723635",
+        "RawDataHistogramMap_frame_0_1781676720274072"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781676156645124",
+        "RawDataHistogramMap_frame_0_1781676206948307",
+        "RawDataHistogramMap_frame_0_1781676248263628",
+        "RawDataHistogramMap_frame_0_1781676317471430",
+        "RawDataHistogramMap_frame_0_1781676364474918",
+        "RawDataHistogramMap_frame_0_1781676407801744",
+        "RawDataHistogramMap_frame_0_1781676530071514",
+        "RawDataHistogramMap_frame_0_1781676577253633",
+        "RawDataHistogramMap_frame_0_1781676635451151",
+        "RawDataHistogramMap_frame_0_1781676697679664"
+      ],
+      "train_poses": "c8bc692dfc6fa88de8df53278175f46029fb5690f045c1a31d167aa8a15db456",
+      "test_poses": "c94d1d14f423d769431a875cecd5f080642e49d81290d8db0635d03500b5888a",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_010": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781679944454677",
+        "RawDataHistogramMap_frame_0_1781679998788791",
+        "RawDataHistogramMap_frame_0_1781680047631248",
+        "RawDataHistogramMap_frame_0_1781680090950122",
+        "RawDataHistogramMap_frame_0_1781680141812048",
+        "RawDataHistogramMap_frame_0_1781680188802685",
+        "RawDataHistogramMap_frame_0_1781680232325646",
+        "RawDataHistogramMap_frame_0_1781680279319584",
+        "RawDataHistogramMap_frame_0_1781680332009570",
+        "RawDataHistogramMap_frame_0_1781680379191537",
+        "RawDataHistogramMap_frame_0_1781680431881440",
+        "RawDataHistogramMap_frame_0_1781680480899749"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781679968871926",
+        "RawDataHistogramMap_frame_0_1781680023214058",
+        "RawDataHistogramMap_frame_0_1781680068381809",
+        "RawDataHistogramMap_frame_0_1781680117394817",
+        "RawDataHistogramMap_frame_0_1781680166234385",
+        "RawDataHistogramMap_frame_0_1781680209744291",
+        "RawDataHistogramMap_frame_0_1781680254907011",
+        "RawDataHistogramMap_frame_0_1781680313283536",
+        "RawDataHistogramMap_frame_0_1781680354774455",
+        "RawDataHistogramMap_frame_0_1781680403601063",
+        "RawDataHistogramMap_frame_0_1781680456290906",
+        "RawDataHistogramMap_frame_0_1781680505316675"
+      ],
+      "train_poses": "82fa6f2e1f3fd87893fa5ce17abebe6c266478e5da82d85b0afdb20807853034",
+      "test_poses": "e2a15a925b9ef0a0a3fa4c47b537ce2d25c5d7583cce304663d8606f7e4baf92",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_011": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781680738490523",
+        "RawDataHistogramMap_frame_0_1781680796687996",
+        "RawDataHistogramMap_frame_0_1781680845327680",
+        "RawDataHistogramMap_frame_0_1781680890496515",
+        "RawDataHistogramMap_frame_0_1781680935659179",
+        "RawDataHistogramMap_frame_0_1781680989993511",
+        "RawDataHistogramMap_frame_0_1781681033332956",
+        "RawDataHistogramMap_frame_0_1781681076471549",
+        "RawDataHistogramMap_frame_0_1781681119614781",
+        "RawDataHistogramMap_frame_0_1781681162933736"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781680774101477",
+        "RawDataHistogramMap_frame_0_1781680821100126",
+        "RawDataHistogramMap_frame_0_1781680869748285",
+        "RawDataHistogramMap_frame_0_1781680913069981",
+        "RawDataHistogramMap_frame_0_1781680967603437",
+        "RawDataHistogramMap_frame_0_1781681012574854",
+        "RawDataHistogramMap_frame_0_1781681053895295",
+        "RawDataHistogramMap_frame_0_1781681097033462",
+        "RawDataHistogramMap_frame_0_1781681140352350",
+        "RawDataHistogramMap_frame_0_1781681185331559"
+      ],
+      "train_poses": "67ed3094d1adcf18f547350dc10d873bede8cd66cfe2c4db827d9aa7e9b1f703",
+      "test_poses": "dffd92d0b9b43b166a180df17a7fad4c5d7af2932ae964f38df242c4edd9b93d",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_012": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781681810421362",
+        "RawDataHistogramMap_frame_0_1781681866594666",
+        "RawDataHistogramMap_frame_0_1781681932324427",
+        "RawDataHistogramMap_frame_0_1781681977298496",
+        "RawDataHistogramMap_frame_0_1781682022277694",
+        "RawDataHistogramMap_frame_0_1781682074788568",
+        "RawDataHistogramMap_frame_0_1781682119767705",
+        "RawDataHistogramMap_frame_0_1781682164925815",
+        "RawDataHistogramMap_frame_0_1781682215600592",
+        "RawDataHistogramMap_frame_0_1781682336766010",
+        "RawDataHistogramMap_frame_0_1781682402481694"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781681836674681",
+        "RawDataHistogramMap_frame_0_1781681892847963",
+        "RawDataHistogramMap_frame_0_1781681954900824",
+        "RawDataHistogramMap_frame_0_1781681999701432",
+        "RawDataHistogramMap_frame_0_1781682046511298",
+        "RawDataHistogramMap_frame_0_1781682099017645",
+        "RawDataHistogramMap_frame_0_1781682144180429",
+        "RawDataHistogramMap_frame_0_1781682191178785",
+        "RawDataHistogramMap_frame_0_1781682374402555"
+      ],
+      "train_poses": "c66550fc9d164112bf37c4d844e450a6bb44883161b13b874a52bed4ff2e5391",
+      "test_poses": "268c9f5c742fb45827c1235d7742fc80cc74778e7c2a974e45197d3147d67c9a",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_013": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781683855334950",
+        "RawDataHistogramMap_frame_0_1781683896458537",
+        "RawDataHistogramMap_frame_0_1781683943457256",
+        "RawDataHistogramMap_frame_0_1781683984952161",
+        "RawDataHistogramMap_frame_0_1781684028279719",
+        "RawDataHistogramMap_frame_0_1781684073442848",
+        "RawDataHistogramMap_frame_0_1781684114932240",
+        "RawDataHistogramMap_frame_0_1781684160267136",
+        "RawDataHistogramMap_frame_0_1781684205620635",
+        "RawDataHistogramMap_frame_0_1781684245276429"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781683875896805",
+        "RawDataHistogramMap_frame_0_1781683919040009",
+        "RawDataHistogramMap_frame_0_1781683966041613",
+        "RawDataHistogramMap_frame_0_1781684005505359",
+        "RawDataHistogramMap_frame_0_1781684054528206",
+        "RawDataHistogramMap_frame_0_1781684096024045",
+        "RawDataHistogramMap_frame_0_1781684137685801",
+        "RawDataHistogramMap_frame_0_1781684186520264",
+        "RawDataHistogramMap_frame_0_1781684228207418"
+      ],
+      "train_poses": "fd3e68a5c8e50595a927ecd831ea4817b465de514e4b427f8c8bfd75be283eaf",
+      "test_poses": "b017f9ed6bf540f23eff9597b679e0eb55e6b34ca0654af74d92033478c5896b",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_014": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781684610889729",
+        "RawDataHistogramMap_frame_0_1781684672574791",
+        "RawDataHistogramMap_frame_0_1781684713699637",
+        "RawDataHistogramMap_frame_0_1781684754816196",
+        "RawDataHistogramMap_frame_0_1781684796130380",
+        "RawDataHistogramMap_frame_0_1781684839268929",
+        "RawDataHistogramMap_frame_0_1781684880397825",
+        "RawDataHistogramMap_frame_0_1781684921692301",
+        "RawDataHistogramMap_frame_0_1781684962999693",
+        "RawDataHistogramMap_frame_0_1781685006143023",
+        "RawDataHistogramMap_frame_0_1781685047450410",
+        "RawDataHistogramMap_frame_0_1781685092441232"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781684653836803",
+        "RawDataHistogramMap_frame_0_1781684693136328",
+        "RawDataHistogramMap_frame_0_1781684736089490",
+        "RawDataHistogramMap_frame_0_1781684775568990",
+        "RawDataHistogramMap_frame_0_1781684818520724",
+        "RawDataHistogramMap_frame_0_1781684859647299",
+        "RawDataHistogramMap_frame_0_1781684900951908",
+        "RawDataHistogramMap_frame_0_1781684944097809",
+        "RawDataHistogramMap_frame_0_1781684985588973",
+        "RawDataHistogramMap_frame_0_1781685026712624",
+        "RawDataHistogramMap_frame_0_1781685066184239",
+        "RawDataHistogramMap_frame_0_1781685112999123"
+      ],
+      "train_poses": "3168d3d3af38a5c73e914e2171e92d198fa13c6c3d29ae0a5c0c8592df7adbe0",
+      "test_poses": "cf9de7102a3ea11b20fd3173695f88cc36c31b20e397fc2109c43783fa09ea44",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_015": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781685359471817",
+        "RawDataHistogramMap_frame_0_1781685406470353",
+        "RawDataHistogramMap_frame_0_1781685449784716",
+        "RawDataHistogramMap_frame_0_1781685498619271",
+        "RawDataHistogramMap_frame_0_1781685543782024",
+        "RawDataHistogramMap_frame_0_1781685594643760",
+        "RawDataHistogramMap_frame_0_1781685637970836",
+        "RawDataHistogramMap_frame_0_1781685683317087",
+        "RawDataHistogramMap_frame_0_1781685728472048",
+        "RawDataHistogramMap_frame_0_1781685777502663",
+        "RawDataHistogramMap_frame_0_1781685817153190",
+        "RawDataHistogramMap_frame_0_1781685870029886"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781685381864771",
+        "RawDataHistogramMap_frame_0_1781685430888132",
+        "RawDataHistogramMap_frame_0_1781685472187634",
+        "RawDataHistogramMap_frame_0_1781685523227767",
+        "RawDataHistogramMap_frame_0_1781685570218767",
+        "RawDataHistogramMap_frame_0_1781685617225302",
+        "RawDataHistogramMap_frame_0_1781685660551931",
+        "RawDataHistogramMap_frame_0_1781685707726545",
+        "RawDataHistogramMap_frame_0_1781685751061237",
+        "RawDataHistogramMap_frame_0_1781685798235686",
+        "RawDataHistogramMap_frame_0_1781685843589722",
+        "RawDataHistogramMap_frame_0_1781685898299355"
+      ],
+      "train_poses": "37826de8b6c575b9f1d70c0443340b77fc9913cfc3c97538b952d99371495a2f",
+      "test_poses": "b2eda8757a3d0d076c160ccfa9d19d2db6524a99dab21de480bc382a2277740c",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_016": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781685987339736",
+        "RawDataHistogramMap_frame_0_1781686034525089",
+        "RawDataHistogramMap_frame_0_1781686083721989",
+        "RawDataHistogramMap_frame_0_1781686127234028",
+        "RawDataHistogramMap_frame_0_1781686168913831",
+        "RawDataHistogramMap_frame_0_1781686216091025",
+        "RawDataHistogramMap_frame_0_1781686255746208",
+        "RawDataHistogramMap_frame_0_1781686302928426",
+        "RawDataHistogramMap_frame_0_1781686352122368",
+        "RawDataHistogramMap_frame_0_1781686395643422",
+        "RawDataHistogramMap_frame_0_1781686445025986",
+        "RawDataHistogramMap_frame_0_1781686495885135",
+        "RawDataHistogramMap_frame_0_1781686535710953"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781686011757002",
+        "RawDataHistogramMap_frame_0_1781686059114977",
+        "RawDataHistogramMap_frame_0_1781686110160287",
+        "RawDataHistogramMap_frame_0_1781686151835126",
+        "RawDataHistogramMap_frame_0_1781686189659458",
+        "RawDataHistogramMap_frame_0_1781686236836508",
+        "RawDataHistogramMap_frame_0_1781686276491778",
+        "RawDataHistogramMap_frame_0_1781686329548756",
+        "RawDataHistogramMap_frame_0_1781686373059077",
+        "RawDataHistogramMap_frame_0_1781686418586460",
+        "RawDataHistogramMap_frame_0_1781686471279226",
+        "RawDataHistogramMap_frame_0_1781686514789730"
+      ],
+      "train_poses": "5fe814ae46911315c29ad1dbc77b60be4477b61723eef04f10529941f829f4e0",
+      "test_poses": "cd5e3c152342740a6584c86ffb503b30abbc68fd9c512632082ddea512e69751",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_017": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781686640907219",
+        "RawDataHistogramMap_frame_0_1781686684601313",
+        "RawDataHistogramMap_frame_0_1781686728118472",
+        "RawDataHistogramMap_frame_0_1781686782821221",
+        "RawDataHistogramMap_frame_0_1781686847084958",
+        "RawDataHistogramMap_frame_0_1781750012302421",
+        "RawDataHistogramMap_frame_0_1781750125210128",
+        "RawDataHistogramMap_frame_0_1781750172208362",
+        "RawDataHistogramMap_frame_0_1781750243244321",
+        "RawDataHistogramMap_frame_0_1781750292262524",
+        "RawDataHistogramMap_frame_0_1781750339268913",
+        "RawDataHistogramMap_frame_0_1781750393611115"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781686657992478",
+        "RawDataHistogramMap_frame_0_1781686707190517",
+        "RawDataHistogramMap_frame_0_1781686754556202",
+        "RawDataHistogramMap_frame_0_1781686814960563",
+        "RawDataHistogramMap_frame_0_1781749984213976",
+        "RawDataHistogramMap_frame_0_1781750096937175",
+        "RawDataHistogramMap_frame_0_1781750147786202",
+        "RawDataHistogramMap_frame_0_1781750220846542",
+        "RawDataHistogramMap_frame_0_1781750267845192",
+        "RawDataHistogramMap_frame_0_1781750316687652",
+        "RawDataHistogramMap_frame_0_1781750363678395",
+        "RawDataHistogramMap_frame_0_1781750416368167"
+      ],
+      "train_poses": "109160287e117afdb08e4ccfd5b224eceff5622c744b874e68b2dc0f9e5f3b0d",
+      "test_poses": "ad4347bb974882a30b6c06f03a70b031a9ea8c45df98608d06be0fe65c24ae5e",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_018": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781750708090134",
+        "RawDataHistogramMap_frame_0_1781750753252876",
+        "RawDataHistogramMap_frame_0_1781750802462411",
+        "RawDataHistogramMap_frame_0_1781750851480540",
+        "RawDataHistogramMap_frame_0_1781750902337686",
+        "RawDataHistogramMap_frame_0_1781750953364316",
+        "RawDataHistogramMap_frame_0_1781751011753106",
+        "RawDataHistogramMap_frame_0_1781751073989595",
+        "RawDataHistogramMap_frame_0_1781751128874929",
+        "RawDataHistogramMap_frame_0_1781751183775573",
+        "RawDataHistogramMap_frame_0_1781751232798939",
+        "RawDataHistogramMap_frame_0_1781751291167165",
+        "RawDataHistogramMap_frame_0_1781751344040678"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781750730679338",
+        "RawDataHistogramMap_frame_0_1781750777864619",
+        "RawDataHistogramMap_frame_0_1781750826871871",
+        "RawDataHistogramMap_frame_0_1781750875897688",
+        "RawDataHistogramMap_frame_0_1781750926935509",
+        "RawDataHistogramMap_frame_0_1781750979806153",
+        "RawDataHistogramMap_frame_0_1781751040023174",
+        "RawDataHistogramMap_frame_0_1781751100610184",
+        "RawDataHistogramMap_frame_0_1781751159167036",
+        "RawDataHistogramMap_frame_0_1781751208185164",
+        "RawDataHistogramMap_frame_0_1781751264730411",
+        "RawDataHistogramMap_frame_0_1781751317615031"
+      ],
+      "train_poses": "f0f7f917dbcac224c5be7affd1634b3aa0989b997f97083f39b1f5b8bad5355b",
+      "test_poses": "f12e703ea802f2d74f55d4d10a32c1e5d6208694983f28cf89d3825a062ac4b3",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_019": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781751468705206",
+        "RawDataHistogramMap_frame_0_1781751512032063",
+        "RawDataHistogramMap_frame_0_1781751555542583",
+        "RawDataHistogramMap_frame_0_1781751600881052",
+        "RawDataHistogramMap_frame_0_1781751644207925",
+        "RawDataHistogramMap_frame_0_1781751697089373",
+        "RawDataHistogramMap_frame_0_1781751746291111",
+        "RawDataHistogramMap_frame_0_1781751797137224",
+        "RawDataHistogramMap_frame_0_1781751846155390",
+        "RawDataHistogramMap_frame_0_1781751889678489",
+        "RawDataHistogramMap_frame_0_1781751937039636",
+        "RawDataHistogramMap_frame_0_1781751986057812"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781751489455010",
+        "RawDataHistogramMap_frame_0_1781751534796850",
+        "RawDataHistogramMap_frame_0_1781751578116069",
+        "RawDataHistogramMap_frame_0_1781751625481927",
+        "RawDataHistogramMap_frame_0_1781751672304911",
+        "RawDataHistogramMap_frame_0_1781751721682329",
+        "RawDataHistogramMap_frame_0_1781751774567753",
+        "RawDataHistogramMap_frame_0_1781751821748705",
+        "RawDataHistogramMap_frame_0_1781751868932999",
+        "RawDataHistogramMap_frame_0_1781751912438803",
+        "RawDataHistogramMap_frame_0_1781751959613128"
+      ],
+      "train_poses": "ec8df0a23691919e96d9b669c0be8e4ead66f69826538ae8ee965637f27ed471",
+      "test_poses": "cbdf90f5a0e232d3f2213a846891249ad58f1eea35e072e1d67983354ec5b74b",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_020": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781752111073732",
+        "RawDataHistogramMap_frame_0_1781752158447234",
+        "RawDataHistogramMap_frame_0_1781752198102604",
+        "RawDataHistogramMap_frame_0_1781752241245991",
+        "RawDataHistogramMap_frame_0_1781752286584476",
+        "RawDataHistogramMap_frame_0_1781752337622078",
+        "RawDataHistogramMap_frame_0_1781752392339346",
+        "RawDataHistogramMap_frame_0_1781752441349614",
+        "RawDataHistogramMap_frame_0_1781752499914399",
+        "RawDataHistogramMap_frame_0_1781752547107729",
+        "RawDataHistogramMap_frame_0_1781752596126987",
+        "RawDataHistogramMap_frame_0_1781752645324504"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781752133851070",
+        "RawDataHistogramMap_frame_0_1781752179192959",
+        "RawDataHistogramMap_frame_0_1781752220684007",
+        "RawDataHistogramMap_frame_0_1781752264015392",
+        "RawDataHistogramMap_frame_0_1781752315048538",
+        "RawDataHistogramMap_frame_0_1781752367730609",
+        "RawDataHistogramMap_frame_0_1781752414925677",
+        "RawDataHistogramMap_frame_0_1781752477333000",
+        "RawDataHistogramMap_frame_0_1781752524343513",
+        "RawDataHistogramMap_frame_0_1781752573542235",
+        "RawDataHistogramMap_frame_0_1781752620726669"
+      ],
+      "train_poses": "d3fb3af1e3e363951c46144d667ae54ae5c4c5b24d42660d1ac80eaf410bb41b",
+      "test_poses": "96e9e4983475995fc8ab5adcd9dd55dd4f30b4146ab32464f4c5e733ba5e9b3f",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_021": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781753794009487",
+        "RawDataHistogramMap_frame_0_1781753842832042",
+        "RawDataHistogramMap_frame_0_1781753891850119",
+        "RawDataHistogramMap_frame_0_1781753934993399",
+        "RawDataHistogramMap_frame_0_1781753985847345",
+        "RawDataHistogramMap_frame_0_1781754038366661",
+        "RawDataHistogramMap_frame_0_1781754091056553",
+        "RawDataHistogramMap_frame_0_1781754138233598",
+        "RawDataHistogramMap_frame_0_1781754185407872",
+        "RawDataHistogramMap_frame_0_1781754236269744",
+        "RawDataHistogramMap_frame_0_1781754283260462",
+        "RawDataHistogramMap_frame_0_1781754336133911"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781753822094405",
+        "RawDataHistogramMap_frame_0_1781753865413425",
+        "RawDataHistogramMap_frame_0_1781753914247900",
+        "RawDataHistogramMap_frame_0_1781753961438095",
+        "RawDataHistogramMap_frame_0_1781754012108410",
+        "RawDataHistogramMap_frame_0_1781754066634095",
+        "RawDataHistogramMap_frame_0_1781754115472124",
+        "RawDataHistogramMap_frame_0_1781754160807017",
+        "RawDataHistogramMap_frame_0_1781754209837798",
+        "RawDataHistogramMap_frame_0_1781754258843237",
+        "RawDataHistogramMap_frame_0_1781754309705114",
+        "RawDataHistogramMap_frame_0_1781754358909375"
+      ],
+      "train_poses": "fcfddf8e23b767943094cba942903294e4129ce00c3e9a261ed44873e2f53366",
+      "test_poses": "9d031ee4e5765c826b50b6e234c47e61213c99d09c489c146974019c574e573f",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_022": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1781754458962411",
+        "RawDataHistogramMap_frame_0_1781754502289125",
+        "RawDataHistogramMap_frame_0_1781754555162785",
+        "RawDataHistogramMap_frame_0_1781754606192561",
+        "RawDataHistogramMap_frame_0_1781754659257520",
+        "RawDataHistogramMap_frame_0_1781754706439952",
+        "RawDataHistogramMap_frame_0_1781754753621864",
+        "RawDataHistogramMap_frame_0_1781754800992869",
+        "RawDataHistogramMap_frame_0_1781754850005949",
+        "RawDataHistogramMap_frame_0_1781754897363864",
+        "RawDataHistogramMap_frame_0_1781754940886822",
+        "RawDataHistogramMap_frame_0_1781754986417253",
+        "RawDataHistogramMap_frame_0_1781755041126166",
+        "RawDataHistogramMap_frame_0_1781755094170722"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1781754481535954",
+        "RawDataHistogramMap_frame_0_1781754528726119",
+        "RawDataHistogramMap_frame_0_1781754581596753",
+        "RawDataHistogramMap_frame_0_1781754634656429",
+        "RawDataHistogramMap_frame_0_1781754683858149",
+        "RawDataHistogramMap_frame_0_1781754729025306",
+        "RawDataHistogramMap_frame_0_1781754776390676",
+        "RawDataHistogramMap_frame_0_1781754827428627",
+        "RawDataHistogramMap_frame_0_1781754874790407",
+        "RawDataHistogramMap_frame_0_1781754920136530",
+        "RawDataHistogramMap_frame_0_1781754961815993",
+        "RawDataHistogramMap_frame_0_1781755014684815",
+        "RawDataHistogramMap_frame_0_1781755069399283"
+      ],
+      "train_poses": "b5f2928e0f0e53a8fbdc4325748d6e862ffb2af8268033084f005e8225983c10",
+      "test_poses": "ff0c1447b69cb377391e884620e64009a7d468adaa556bc1fa4afd689cd3361d",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_023": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782024042184993",
+        "RawDataHistogramMap_frame_0_1782024098351841",
+        "RawDataHistogramMap_frame_0_1782024154721412",
+        "RawDataHistogramMap_frame_0_1782024201352575",
+        "RawDataHistogramMap_frame_0_1782024248159775",
+        "RawDataHistogramMap_frame_0_1782024291499153",
+        "RawDataHistogramMap_frame_0_1782024336478781",
+        "RawDataHistogramMap_frame_0_1782024390999411",
+        "RawDataHistogramMap_frame_0_1782024439642308",
+        "RawDataHistogramMap_frame_0_1782024488301180",
+        "RawDataHistogramMap_frame_0_1782024535485948",
+        "RawDataHistogramMap_frame_0_1782024582487034",
+        "RawDataHistogramMap_frame_0_1782024641046630"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782024075966791",
+        "RawDataHistogramMap_frame_0_1782024122769062",
+        "RawDataHistogramMap_frame_0_1782024177111179",
+        "RawDataHistogramMap_frame_0_1782024227597906",
+        "RawDataHistogramMap_frame_0_1782024270749023",
+        "RawDataHistogramMap_frame_0_1782024315911768",
+        "RawDataHistogramMap_frame_0_1782024364746241",
+        "RawDataHistogramMap_frame_0_1782024415225043",
+        "RawDataHistogramMap_frame_0_1782024462052757",
+        "RawDataHistogramMap_frame_0_1782024512901778",
+        "RawDataHistogramMap_frame_0_1782024556220847",
+        "RawDataHistogramMap_frame_0_1782024607087870"
+      ],
+      "train_poses": "fdf867ce9f9f172200d9a62a11791cf8684ae9bd41dfba59c31fefa323e42a03",
+      "test_poses": "18bff45b34ba844c1e8280e10df0a3c5c52a6b8a971c5863d9b86779231378ac",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_024": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782024755977161",
+        "RawDataHistogramMap_frame_0_1782024801311295",
+        "RawDataHistogramMap_frame_0_1782024851981671",
+        "RawDataHistogramMap_frame_0_1782024904868207",
+        "RawDataHistogramMap_frame_0_1782024953689652",
+        "RawDataHistogramMap_frame_0_1782025010246359",
+        "RawDataHistogramMap_frame_0_1782025072295522",
+        "RawDataHistogramMap_frame_0_1782025123333314",
+        "RawDataHistogramMap_frame_0_1782025178042644",
+        "RawDataHistogramMap_frame_0_1782025236607344",
+        "RawDataHistogramMap_frame_0_1782025315733917",
+        "RawDataHistogramMap_frame_0_1782025375955400",
+        "RawDataHistogramMap_frame_0_1782025428816500"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782024776894043",
+        "RawDataHistogramMap_frame_0_1782024827571369",
+        "RawDataHistogramMap_frame_0_1782024880265355",
+        "RawDataHistogramMap_frame_0_1782024929285313",
+        "RawDataHistogramMap_frame_0_1782024983805816",
+        "RawDataHistogramMap_frame_0_1782025040355988",
+        "RawDataHistogramMap_frame_0_1782025096896559",
+        "RawDataHistogramMap_frame_0_1782025147938837",
+        "RawDataHistogramMap_frame_0_1782025212006402",
+        "RawDataHistogramMap_frame_0_1782025285617535",
+        "RawDataHistogramMap_frame_0_1782025345834528",
+        "RawDataHistogramMap_frame_0_1782025402387431"
+      ],
+      "train_poses": "64c19cea4faf7afe47b34dfa7b6b1aade53b3dd05b225e2a9a6ddd709d381ff1",
+      "test_poses": "2e21b21bfcb72bf3b772e1868b5184ca9c3c89abb372b27721947a9bd848b2a0",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_025": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782025546137442",
+        "RawDataHistogramMap_frame_0_1782025595155534",
+        "RawDataHistogramMap_frame_0_1782025679965498",
+        "RawDataHistogramMap_frame_0_1782025734687342",
+        "RawDataHistogramMap_frame_0_1782025785720365",
+        "RawDataHistogramMap_frame_0_1782025838598383",
+        "RawDataHistogramMap_frame_0_1782025887795520",
+        "RawDataHistogramMap_frame_0_1782025931305738",
+        "RawDataHistogramMap_frame_0_1782025980324064",
+        "RawDataHistogramMap_frame_0_1782026029342050",
+        "RawDataHistogramMap_frame_0_1782026074680574",
+        "RawDataHistogramMap_frame_0_1782026144268460",
+        "RawDataHistogramMap_frame_0_1782026193289656",
+        "RawDataHistogramMap_frame_0_1782026247999585"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782025566691446",
+        "RawDataHistogramMap_frame_0_1782025627103334",
+        "RawDataHistogramMap_frame_0_1782025710081914",
+        "RawDataHistogramMap_frame_0_1782025762955289",
+        "RawDataHistogramMap_frame_0_1782025812149147",
+        "RawDataHistogramMap_frame_0_1782025859522864",
+        "RawDataHistogramMap_frame_0_1782025908545582",
+        "RawDataHistogramMap_frame_0_1782025955898879",
+        "RawDataHistogramMap_frame_0_1782026002910425",
+        "RawDataHistogramMap_frame_0_1782026050087468",
+        "RawDataHistogramMap_frame_0_1782026121687098",
+        "RawDataHistogramMap_frame_0_1782026166849862",
+        "RawDataHistogramMap_frame_0_1782026221559264"
+      ],
+      "train_poses": "5f82ca716a63077b4e927cb6f384cd61c3591f5ddd1172376361ceff625f2588",
+      "test_poses": "c5d8b84a12635643c099aaf7e1ebb17d87ad46a02c039a53a650f831f756344d",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_026": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782026368246475",
+        "RawDataHistogramMap_frame_0_1782026421119947",
+        "RawDataHistogramMap_frame_0_1782026479493176",
+        "RawDataHistogramMap_frame_0_1782026547237326",
+        "RawDataHistogramMap_frame_0_1782026639773813",
+        "RawDataHistogramMap_frame_0_1782026690811439",
+        "RawDataHistogramMap_frame_0_1782026745512919",
+        "RawDataHistogramMap_frame_0_1782026790675681",
+        "RawDataHistogramMap_frame_0_1782026932234229",
+        "RawDataHistogramMap_frame_0_1782026983270677",
+        "RawDataHistogramMap_frame_0_1782027036317217",
+        "RawDataHistogramMap_frame_0_1782027081663505"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782026391014309",
+        "RawDataHistogramMap_frame_0_1782026453056438",
+        "RawDataHistogramMap_frame_0_1782026509601668",
+        "RawDataHistogramMap_frame_0_1782026571846014",
+        "RawDataHistogramMap_frame_0_1782026668043069",
+        "RawDataHistogramMap_frame_0_1782026720919962",
+        "RawDataHistogramMap_frame_0_1782026766269989",
+        "RawDataHistogramMap_frame_0_1782026909648953",
+        "RawDataHistogramMap_frame_0_1782026958667054",
+        "RawDataHistogramMap_frame_0_1782027009704702",
+        "RawDataHistogramMap_frame_0_1782027057070447",
+        "RawDataHistogramMap_frame_0_1782027113607923"
+      ],
+      "train_poses": "7a2057ea8cb4b351624a3dfc9c7fe501f1c3c662533f8b3c4b410302b2ce08e9",
+      "test_poses": "1ee4663e3069cda4a27b69f8f57a7f4ea3567d027f758a041671b07918d6edca",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_027": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782027204675710",
+        "RawDataHistogramMap_frame_0_1782027251857906",
+        "RawDataHistogramMap_frame_0_1782027297204284",
+        "RawDataHistogramMap_frame_0_1782027353933143",
+        "RawDataHistogramMap_frame_0_1782027404970581",
+        "RawDataHistogramMap_frame_0_1782027456000565",
+        "RawDataHistogramMap_frame_0_1782027518237057",
+        "RawDataHistogramMap_frame_0_1782027573321363",
+        "RawDataHistogramMap_frame_0_1782027629866604",
+        "RawDataHistogramMap_frame_0_1782027688431578",
+        "RawDataHistogramMap_frame_0_1782027737449598"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782027229092920",
+        "RawDataHistogramMap_frame_0_1782027274431514",
+        "RawDataHistogramMap_frame_0_1782027325652713",
+        "RawDataHistogramMap_frame_0_1782027380553602",
+        "RawDataHistogramMap_frame_0_1782027433243445",
+        "RawDataHistogramMap_frame_0_1782027484273176",
+        "RawDataHistogramMap_frame_0_1782027542847753",
+        "RawDataHistogramMap_frame_0_1782027603429953",
+        "RawDataHistogramMap_frame_0_1782027658143081",
+        "RawDataHistogramMap_frame_0_1782027711017606",
+        "RawDataHistogramMap_frame_0_1782027762054697"
+      ],
+      "train_poses": "e1480ab992206ceaa825d892509613fb31d7e8ca7da4f67e58e899569c2770da",
+      "test_poses": "775b650383c88f101025094e128d80bda09d38c0c73378dd7788999b2e74918a",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_028": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782028980073389",
+        "RawDataHistogramMap_frame_0_1782029026709504",
+        "RawDataHistogramMap_frame_0_1782029071688674",
+        "RawDataHistogramMap_frame_0_1782029118674749",
+        "RawDataHistogramMap_frame_0_1782029165502407",
+        "RawDataHistogramMap_frame_0_1782029212501033",
+        "RawDataHistogramMap_frame_0_1782029253803765",
+        "RawDataHistogramMap_frame_0_1782029295110917",
+        "RawDataHistogramMap_frame_0_1782029338438071",
+        "RawDataHistogramMap_frame_0_1782029385436615",
+        "RawDataHistogramMap_frame_0_1782029434271240"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782029004299186",
+        "RawDataHistogramMap_frame_0_1782029051114265",
+        "RawDataHistogramMap_frame_0_1782029094081838",
+        "RawDataHistogramMap_frame_0_1782029144747294",
+        "RawDataHistogramMap_frame_0_1782029191742969",
+        "RawDataHistogramMap_frame_0_1782029233241786",
+        "RawDataHistogramMap_frame_0_1782029272713393",
+        "RawDataHistogramMap_frame_0_1782029317692630",
+        "RawDataHistogramMap_frame_0_1782029359183575",
+        "RawDataHistogramMap_frame_0_1782029413709353"
+      ],
+      "train_poses": "f4d83fd0ba3c3d0755bcb9c7dba4aeb69d289177ee722db74e3ce3d746484630",
+      "test_poses": "c37e6e278b212b24cde503835f5624c3ab96c2d733458dcb32e6248cdf74963c",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_029": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782029551400712",
+        "RawDataHistogramMap_frame_0_1782029598399412",
+        "RawDataHistogramMap_frame_0_1782029641725975",
+        "RawDataHistogramMap_frame_0_1782029688908286",
+        "RawDataHistogramMap_frame_0_1782029745267349",
+        "RawDataHistogramMap_frame_0_1782029797959992",
+        "RawDataHistogramMap_frame_0_1782029856341301",
+        "RawDataHistogramMap_frame_0_1782029912886268",
+        "RawDataHistogramMap_frame_0_1782029952541374",
+        "RawDataHistogramMap_frame_0_1782029995868497",
+        "RawDataHistogramMap_frame_0_1782030042867038",
+        "RawDataHistogramMap_frame_0_1782030088213570",
+        "RawDataHistogramMap_frame_0_1782030142923002"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782029575817804",
+        "RawDataHistogramMap_frame_0_1782029620980579",
+        "RawDataHistogramMap_frame_0_1782029662471716",
+        "RawDataHistogramMap_frame_0_1782029716997558",
+        "RawDataHistogramMap_frame_0_1782029771699036",
+        "RawDataHistogramMap_frame_0_1782029822565932",
+        "RawDataHistogramMap_frame_0_1782029894160444",
+        "RawDataHistogramMap_frame_0_1782029931795932",
+        "RawDataHistogramMap_frame_0_1782029974939414",
+        "RawDataHistogramMap_frame_0_1782030018455057",
+        "RawDataHistogramMap_frame_0_1782030067460162",
+        "RawDataHistogramMap_frame_0_1782030116478299",
+        "RawDataHistogramMap_frame_0_1782030169351792"
+      ],
+      "train_poses": "5f9a80d9b0901dac7075b7b3ba499167b07d151e487b94df09e5ba3a2023b79d",
+      "test_poses": "a119b4435eb9648473801d15ccf349830c8502dc1ea87096a8481d493d14a8af",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_030": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782030277309671",
+        "RawDataHistogramMap_frame_0_1782030322656045",
+        "RawDataHistogramMap_frame_0_1782030373693772",
+        "RawDataHistogramMap_frame_0_1782030417204164",
+        "RawDataHistogramMap_frame_0_1782030458695149",
+        "RawDataHistogramMap_frame_0_1782030507529790",
+        "RawDataHistogramMap_frame_0_1782030556540036",
+        "RawDataHistogramMap_frame_0_1782030605749650",
+        "RawDataHistogramMap_frame_0_1782030651088167",
+        "RawDataHistogramMap_frame_0_1782030709469331",
+        "RawDataHistogramMap_frame_0_1782030758678967",
+        "RawDataHistogramMap_frame_0_1782030811368673",
+        "RawDataHistogramMap_frame_0_1782030860387054"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782030300074768",
+        "RawDataHistogramMap_frame_0_1782030352940332",
+        "RawDataHistogramMap_frame_0_1782030400130522",
+        "RawDataHistogramMap_frame_0_1782030437941856",
+        "RawDataHistogramMap_frame_0_1782030483112490",
+        "RawDataHistogramMap_frame_0_1782030530111025",
+        "RawDataHistogramMap_frame_0_1782030583168077",
+        "RawDataHistogramMap_frame_0_1782030626487303",
+        "RawDataHistogramMap_frame_0_1782030685059909",
+        "RawDataHistogramMap_frame_0_1782030735906067",
+        "RawDataHistogramMap_frame_0_1782030786943695",
+        "RawDataHistogramMap_frame_0_1782030835783318"
+      ],
+      "train_poses": "c48fb5011f19903a6d9e0610abc30d9bf1053e67ad96990c86a8e68f4f75df7e",
+      "test_poses": "741ff11ee74b2208f56be3295d4e4fda56b2c8d18d693f4e443894bf90936209",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_031": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782030996785454",
+        "RawDataHistogramMap_frame_0_1782031043980166",
+        "RawDataHistogramMap_frame_0_1782031081611074",
+        "RawDataHistogramMap_frame_0_1782031123094385",
+        "RawDataHistogramMap_frame_0_1782031172296164",
+        "RawDataHistogramMap_frame_0_1782031215630758",
+        "RawDataHistogramMap_frame_0_1782031264641216",
+        "RawDataHistogramMap_frame_0_1782031308159657",
+        "RawDataHistogramMap_frame_0_1782031357182857",
+        "RawDataHistogramMap_frame_0_1782031400688252",
+        "RawDataHistogramMap_frame_0_1782031447862643",
+        "RawDataHistogramMap_frame_0_1782031500744023"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782031023230119",
+        "RawDataHistogramMap_frame_0_1782031064537404",
+        "RawDataHistogramMap_frame_0_1782031102356591",
+        "RawDataHistogramMap_frame_0_1782031145859404",
+        "RawDataHistogramMap_frame_0_1782031194885429",
+        "RawDataHistogramMap_frame_0_1782031242067633",
+        "RawDataHistogramMap_frame_0_1782031287413951",
+        "RawDataHistogramMap_frame_0_1782031332760468",
+        "RawDataHistogramMap_frame_0_1782031379947800",
+        "RawDataHistogramMap_frame_0_1782031423269642",
+        "RawDataHistogramMap_frame_0_1782031476143188",
+        "RawDataHistogramMap_frame_0_1782031525350087"
+      ],
+      "train_poses": "8f89eda0c981b5faeddca8a0962c29f525a436fe04257305a5662d1a9b13c0db",
+      "test_poses": "c4bec3eb8d23c45c85c0eb94f0cd05e5786ccf879a8905bcdf16e55a620bd299",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_032": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782031895181637",
+        "RawDataHistogramMap_frame_0_1782031941999660",
+        "RawDataHistogramMap_frame_0_1782031992483753",
+        "RawDataHistogramMap_frame_0_1782032037465737",
+        "RawDataHistogramMap_frame_0_1782032082261314",
+        "RawDataHistogramMap_frame_0_1782032127423994",
+        "RawDataHistogramMap_frame_0_1782032174055268",
+        "RawDataHistogramMap_frame_0_1782032226194559",
+        "RawDataHistogramMap_frame_0_1782032276681246",
+        "RawDataHistogramMap_frame_0_1782032323496411",
+        "RawDataHistogramMap_frame_0_1782032376002569",
+        "RawDataHistogramMap_frame_0_1782032432356364"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782031919606993",
+        "RawDataHistogramMap_frame_0_1782031966233148",
+        "RawDataHistogramMap_frame_0_1782032018731764",
+        "RawDataHistogramMap_frame_0_1782032059868083",
+        "RawDataHistogramMap_frame_0_1782032106683654",
+        "RawDataHistogramMap_frame_0_1782032151833356",
+        "RawDataHistogramMap_frame_0_1782032200117082",
+        "RawDataHistogramMap_frame_0_1782032254097193",
+        "RawDataHistogramMap_frame_0_1782032297243171",
+        "RawDataHistogramMap_frame_0_1782032353421308",
+        "RawDataHistogramMap_frame_0_1782032404083758",
+        "RawDataHistogramMap_frame_0_1782032460458314"
+      ],
+      "train_poses": "1bc9518063a90b19998d12f820bb91b8e03170304b4a8a7017f75cafa645899d",
+      "test_poses": "8c446a2e113e321a53e3a8e468268ca76413608388870ee8bc15174efa8738b7",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_033": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782032956252934",
+        "RawDataHistogramMap_frame_0_1782033014463514",
+        "RawDataHistogramMap_frame_0_1782033066956680",
+        "RawDataHistogramMap_frame_0_1782033123147242",
+        "RawDataHistogramMap_frame_0_1782033164452887",
+        "RawDataHistogramMap_frame_0_1782033211265055",
+        "RawDataHistogramMap_frame_0_1782033256244212",
+        "RawDataHistogramMap_frame_0_1782033301226944",
+        "RawDataHistogramMap_frame_0_1782033350049942",
+        "RawDataHistogramMap_frame_0_1782033393376766",
+        "RawDataHistogramMap_frame_0_1782033444054892",
+        "RawDataHistogramMap_frame_0_1782033498389318",
+        "RawDataHistogramMap_frame_0_1782033541716168",
+        "RawDataHistogramMap_frame_0_1782033586886656",
+        "RawDataHistogramMap_frame_0_1782033645267951"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782032980682421",
+        "RawDataHistogramMap_frame_0_1782033046211231",
+        "RawDataHistogramMap_frame_0_1782033100561361",
+        "RawDataHistogramMap_frame_0_1782033141860716",
+        "RawDataHistogramMap_frame_0_1782033188675770",
+        "RawDataHistogramMap_frame_0_1782033233662582",
+        "RawDataHistogramMap_frame_0_1782033280653493",
+        "RawDataHistogramMap_frame_0_1782033331334545",
+        "RawDataHistogramMap_frame_0_1782033374658720",
+        "RawDataHistogramMap_frame_0_1782033415785773",
+        "RawDataHistogramMap_frame_0_1782033470308196",
+        "RawDataHistogramMap_frame_0_1782033519134813",
+        "RawDataHistogramMap_frame_0_1782033564297557",
+        "RawDataHistogramMap_frame_0_1782033614975908",
+        "RawDataHistogramMap_frame_0_1782033671521049"
+      ],
+      "train_poses": "abd932c9b928bf73b0a2b63afaef84383007febe2935137c0a0d14f57ab27fe6",
+      "test_poses": "089ec019a7be69b1e3a4b37e42abc6fa0293ee865339c66d0c9fd620ed8b0130",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_034": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782034033027136",
+        "RawDataHistogramMap_frame_0_1782034083508710",
+        "RawDataHistogramMap_frame_0_1782034128487950",
+        "RawDataHistogramMap_frame_0_1782034171447660",
+        "RawDataHistogramMap_frame_0_1782034216426825",
+        "RawDataHistogramMap_frame_0_1782034261225476",
+        "RawDataHistogramMap_frame_0_1782034308037452",
+        "RawDataHistogramMap_frame_0_1782034354844545",
+        "RawDataHistogramMap_frame_0_1782034405520043",
+        "RawDataHistogramMap_frame_0_1782034448666114",
+        "RawDataHistogramMap_frame_0_1782034493648985",
+        "RawDataHistogramMap_frame_0_1782034536780651",
+        "RawDataHistogramMap_frame_0_1782034579740322"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782034063122626",
+        "RawDataHistogramMap_frame_0_1782034104258632",
+        "RawDataHistogramMap_frame_0_1782034149041939",
+        "RawDataHistogramMap_frame_0_1782034193840517",
+        "RawDataHistogramMap_frame_0_1782034236992341",
+        "RawDataHistogramMap_frame_0_1782034285644201",
+        "RawDataHistogramMap_frame_0_1782034328599086",
+        "RawDataHistogramMap_frame_0_1782034377250226",
+        "RawDataHistogramMap_frame_0_1782034428096287",
+        "RawDataHistogramMap_frame_0_1782034471067703",
+        "RawDataHistogramMap_frame_0_1782034516042886",
+        "RawDataHistogramMap_frame_0_1782034559178425"
+      ],
+      "train_poses": "7a6654a31dfc5338f68419f76b37ca755034c26e22f01e7928d3d8e00d4fb17e",
+      "test_poses": "13c7296a3c0054241bdc9d8bc4f4ecd532c80b292310689db21b5dc23d2eb950",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_035": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782284846863114",
+        "RawDataHistogramMap_frame_0_1782284891829676",
+        "RawDataHistogramMap_frame_0_1782284945995904",
+        "RawDataHistogramMap_frame_0_1782284983440108",
+        "RawDataHistogramMap_frame_0_1782285020900074",
+        "RawDataHistogramMap_frame_0_1782285065884345",
+        "RawDataHistogramMap_frame_0_1782285110671814",
+        "RawDataHistogramMap_frame_0_1782285150145914",
+        "RawDataHistogramMap_frame_0_1782285195125199",
+        "RawDataHistogramMap_frame_0_1782285238265624",
+        "RawDataHistogramMap_frame_0_1782285285266774"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782284871089342",
+        "RawDataHistogramMap_frame_0_1782284923598133",
+        "RawDataHistogramMap_frame_0_1782284964722114",
+        "RawDataHistogramMap_frame_0_1782285004001977",
+        "RawDataHistogramMap_frame_0_1782285043473419",
+        "RawDataHistogramMap_frame_0_1782285086444082",
+        "RawDataHistogramMap_frame_0_1782285131419871",
+        "RawDataHistogramMap_frame_0_1782285170888163",
+        "RawDataHistogramMap_frame_0_1782285214039372",
+        "RawDataHistogramMap_frame_0_1782285266533039",
+        "RawDataHistogramMap_frame_0_1782285306004525"
+      ],
+      "train_poses": "b7351e0a577494bd7acb3f1b609606a9b8674e07447b0a7c9f815e0a79c26363",
+      "test_poses": "78635930e3a8742914bab35cdac977daa9bff9d32972bf0d070c2480c5c62b80",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_036": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782541171317306",
+        "RawDataHistogramMap_frame_0_1782541208589052",
+        "RawDataHistogramMap_frame_0_1782541248061746",
+        "RawDataHistogramMap_frame_0_1782541341691714",
+        "RawDataHistogramMap_frame_0_1782541405575790",
+        "RawDataHistogramMap_frame_0_1782541482687662",
+        "RawDataHistogramMap_frame_0_1782541550427017",
+        "RawDataHistogramMap_frame_0_1782541614499366",
+        "RawDataHistogramMap_frame_0_1782541654154493",
+        "RawDataHistogramMap_frame_0_1782541701145129",
+        "RawDataHistogramMap_frame_0_1782541744668612"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782541191884251",
+        "RawDataHistogramMap_frame_0_1782541227487336",
+        "RawDataHistogramMap_frame_0_1782541266775191",
+        "RawDataHistogramMap_frame_0_1782541367944475",
+        "RawDataHistogramMap_frame_0_1782541427973477",
+        "RawDataHistogramMap_frame_0_1782541507100188",
+        "RawDataHistogramMap_frame_0_1782541588062574",
+        "RawDataHistogramMap_frame_0_1782541633413579",
+        "RawDataHistogramMap_frame_0_1782541680412164",
+        "RawDataHistogramMap_frame_0_1782541723917956",
+        "RawDataHistogramMap_frame_0_1782541765409001"
+      ],
+      "train_poses": "4ef42661c6ef2f7a2f06b0c5958c73884344a873631ef4374f9c7c68c7cfd58c",
+      "test_poses": "a7843b8430ec383b75381aab4a3a5f7fe7f0b9b057b6c78f06d403c92d3422fc",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_037": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782543025946638",
+        "RawDataHistogramMap_frame_0_1782543067075405",
+        "RawDataHistogramMap_frame_0_1782543106166880",
+        "RawDataHistogramMap_frame_0_1782543171891442",
+        "RawDataHistogramMap_frame_0_1782543220550323",
+        "RawDataHistogramMap_frame_0_1782543278564163",
+        "RawDataHistogramMap_frame_0_1782543327207259",
+        "RawDataHistogramMap_frame_0_1782543818122888",
+        "RawDataHistogramMap_frame_0_1782543865312933",
+        "RawDataHistogramMap_frame_0_1782543929390014",
+        "RawDataHistogramMap_frame_0_1782544295280049",
+        "RawDataHistogramMap_frame_0_1782544510802494"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782543046508520",
+        "RawDataHistogramMap_frame_0_1782543083769002",
+        "RawDataHistogramMap_frame_0_1782543147481849",
+        "RawDataHistogramMap_frame_0_1782543194289220",
+        "RawDataHistogramMap_frame_0_1782543244972285",
+        "RawDataHistogramMap_frame_0_1782543302973603",
+        "RawDataHistogramMap_frame_0_1782543398631049",
+        "RawDataHistogramMap_frame_0_1782543844559616",
+        "RawDataHistogramMap_frame_0_1782543906808592",
+        "RawDataHistogramMap_frame_0_1782543951966616",
+        "RawDataHistogramMap_frame_0_1782544344479060"
+      ],
+      "train_poses": "095b4c3216256a641ddd1309d917937c00f90d6f91d272619ab38edaa44f2ed0",
+      "test_poses": "26816d8679c792bbfc71ecd65867b07fb4696b87c46f9acb670fbd9587eecff0",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_038": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782628774976626",
+        "RawDataHistogramMap_frame_0_1782628832990443",
+        "RawDataHistogramMap_frame_0_1782628894851719",
+        "RawDataHistogramMap_frame_0_1782628971966518",
+        "RawDataHistogramMap_frame_0_1782629022629238",
+        "RawDataHistogramMap_frame_0_1782629127833183",
+        "RawDataHistogramMap_frame_0_1782629167121218",
+        "RawDataHistogramMap_frame_0_1782629221830424",
+        "RawDataHistogramMap_frame_0_1782629259466054",
+        "RawDataHistogramMap_frame_0_1782629300957036",
+        "RawDataHistogramMap_frame_0_1782629357685925",
+        "RawDataHistogramMap_frame_0_1782629491705540",
+        "RawDataHistogramMap_frame_0_1782629599288373"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782628808565230",
+        "RawDataHistogramMap_frame_0_1782628853557443",
+        "RawDataHistogramMap_frame_0_1782628936171386",
+        "RawDataHistogramMap_frame_0_1782629000060355",
+        "RawDataHistogramMap_frame_0_1782629107087847",
+        "RawDataHistogramMap_frame_0_1782629144715478",
+        "RawDataHistogramMap_frame_0_1782629202920714",
+        "RawDataHistogramMap_frame_0_1782629240556412",
+        "RawDataHistogramMap_frame_0_1782629280211702",
+        "RawDataHistogramMap_frame_0_1782629336761025",
+        "RawDataHistogramMap_frame_0_1782629457741571",
+        "RawDataHistogramMap_frame_0_1782629563488346",
+        "RawDataHistogramMap_frame_0_1782629629764041"
+      ],
+      "train_poses": "d19276de099921e2e04e2bdbfd115b9e3d3361c10e144c0e4c860636da3a0f49",
+      "test_poses": "7f4dcc7e87ac9d9ffbd046b015dacc111241fac37c52a9028b877ab6e8a791ae",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_039": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782631262208133",
+        "RawDataHistogramMap_frame_0_1782631314897980",
+        "RawDataHistogramMap_frame_0_1782631363541126",
+        "RawDataHistogramMap_frame_0_1782631416231018",
+        "RawDataHistogramMap_frame_0_1782631463421096",
+        "RawDataHistogramMap_frame_0_1782631516111093",
+        "RawDataHistogramMap_frame_0_1782631589362909",
+        "RawDataHistogramMap_frame_0_1782631709789015",
+        "RawDataHistogramMap_frame_0_1782631749260534",
+        "RawDataHistogramMap_frame_0_1782631794431119",
+        "RawDataHistogramMap_frame_0_1782631843632839",
+        "RawDataHistogramMap_frame_0_1782631890631581"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782631290480614",
+        "RawDataHistogramMap_frame_0_1782631339131781",
+        "RawDataHistogramMap_frame_0_1782631389799361",
+        "RawDataHistogramMap_frame_0_1782631436984422",
+        "RawDataHistogramMap_frame_0_1782631487838460",
+        "RawDataHistogramMap_frame_0_1782631555587193",
+        "RawDataHistogramMap_frame_0_1782631625162551",
+        "RawDataHistogramMap_frame_0_1782631730542382",
+        "RawDataHistogramMap_frame_0_1782631770013904",
+        "RawDataHistogramMap_frame_0_1782631817196206",
+        "RawDataHistogramMap_frame_0_1782631868050165"
+      ],
+      "train_poses": "0195d7bd7ad87840adf37b311157e1e2faca6f6c00009995ef0d1f0e81d937a5",
+      "test_poses": "9d277d9ff276402a7c2882eed3be9221cc2e881c704aa6d86f9fbab46f3b4a84",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_040": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782633838350631",
+        "RawDataHistogramMap_frame_0_1782633877822150",
+        "RawDataHistogramMap_frame_0_1782633920965429",
+        "RawDataHistogramMap_frame_0_1782633965936645",
+        "RawDataHistogramMap_frame_0_1782634014778831",
+        "RawDataHistogramMap_frame_0_1782634057922410",
+        "RawDataHistogramMap_frame_0_1782634104921017",
+        "RawDataHistogramMap_frame_0_1782634172665159",
+        "RawDataHistogramMap_frame_0_1782634217827963",
+        "RawDataHistogramMap_frame_0_1782634272353752",
+        "RawDataHistogramMap_frame_0_1782634321364026",
+        "RawDataHistogramMap_frame_0_1782634362671428"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782633859100768",
+        "RawDataHistogramMap_frame_0_1782633900225039",
+        "RawDataHistogramMap_frame_0_1782633943546765",
+        "RawDataHistogramMap_frame_0_1782633992202292",
+        "RawDataHistogramMap_frame_0_1782634037168996",
+        "RawDataHistogramMap_frame_0_1782634082339672",
+        "RawDataHistogramMap_frame_0_1782634144392478",
+        "RawDataHistogramMap_frame_0_1782634195238700",
+        "RawDataHistogramMap_frame_0_1782634249772295",
+        "RawDataHistogramMap_frame_0_1782634300626314",
+        "RawDataHistogramMap_frame_0_1782634341933881"
+      ],
+      "train_poses": "45c81b5469861f1a2f5614abe481f8ec38cb4bccb15ce20d635113ebea5137fd",
+      "test_poses": "818537ce5540b395a68e1c9bba8f0d7acfd8bc36f3b3d7895efb8dae251ee7f1",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_041": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782635008360265",
+        "RawDataHistogramMap_frame_0_1782635047831957",
+        "RawDataHistogramMap_frame_0_1782635087486980",
+        "RawDataHistogramMap_frame_0_1782635125114922",
+        "RawDataHistogramMap_frame_0_1782635164777840",
+        "RawDataHistogramMap_frame_0_1782635204433001",
+        "RawDataHistogramMap_frame_0_1782635242068746",
+        "RawDataHistogramMap_frame_0_1782635281721133",
+        "RawDataHistogramMap_frame_0_1782635319359606",
+        "RawDataHistogramMap_frame_0_1782635362686434",
+        "RawDataHistogramMap_frame_0_1782635404177670"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782635028914497",
+        "RawDataHistogramMap_frame_0_1782635064719369",
+        "RawDataHistogramMap_frame_0_1782635104377328",
+        "RawDataHistogramMap_frame_0_1782635144032224",
+        "RawDataHistogramMap_frame_0_1782635183687542",
+        "RawDataHistogramMap_frame_0_1782635221323332",
+        "RawDataHistogramMap_frame_0_1782635262806449",
+        "RawDataHistogramMap_frame_0_1782635300450056",
+        "RawDataHistogramMap_frame_0_1782635341941102",
+        "RawDataHistogramMap_frame_0_1782635381404699",
+        "RawDataHistogramMap_frame_0_1782635423079355"
+      ],
+      "train_poses": "d91fc728b68aceeb7bf262256d1d8a6434177b54ea74e18eb38186a8581b24bb",
+      "test_poses": "fbfdf1ada43bea4e85e38ce76fc4ddbef34bce52bdfabb1e6219132a421be1af",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_042": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782635994407328",
+        "RawDataHistogramMap_frame_0_1782636035906257",
+        "RawDataHistogramMap_frame_0_1782636081252483",
+        "RawDataHistogramMap_frame_0_1782636119071982",
+        "RawDataHistogramMap_frame_0_1782636153035779",
+        "RawDataHistogramMap_frame_0_1782636192683114",
+        "RawDataHistogramMap_frame_0_1782636230502368",
+        "RawDataHistogramMap_frame_0_1782636271993412",
+        "RawDataHistogramMap_frame_0_1782636311472950",
+        "RawDataHistogramMap_frame_0_1782636351128091",
+        "RawDataHistogramMap_frame_0_1782636390783039",
+        "RawDataHistogramMap_frame_0_1782636430438219"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782636017172319",
+        "RawDataHistogramMap_frame_0_1782636062526663",
+        "RawDataHistogramMap_frame_0_1782636098318494",
+        "RawDataHistogramMap_frame_0_1782636135962111",
+        "RawDataHistogramMap_frame_0_1782636175800686",
+        "RawDataHistogramMap_frame_0_1782636211600642",
+        "RawDataHistogramMap_frame_0_1782636249236318",
+        "RawDataHistogramMap_frame_0_1782636292738952",
+        "RawDataHistogramMap_frame_0_1782636332402017",
+        "RawDataHistogramMap_frame_0_1782636371873522",
+        "RawDataHistogramMap_frame_0_1782636409509105"
+      ],
+      "train_poses": "920dce473b6de951384fb763e8340a4a1d9f3efe8bee13b5ca4f7ec8ee5f366a",
+      "test_poses": "434455aac7d8151f220e1aa28bd5589f6c60ec7990c4431b8114f3bb1959837b",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_043": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782637551721835",
+        "RawDataHistogramMap_frame_0_1782637596701054",
+        "RawDataHistogramMap_frame_0_1782637639849400",
+        "RawDataHistogramMap_frame_0_1782637677104815",
+        "RawDataHistogramMap_frame_0_1782637733466502",
+        "RawDataHistogramMap_frame_0_1782637789840623",
+        "RawDataHistogramMap_frame_0_1782637832982675",
+        "RawDataHistogramMap_frame_0_1782637887505058",
+        "RawDataHistogramMap_frame_0_1782637936515353",
+        "RawDataHistogramMap_frame_0_1782637992877008",
+        "RawDataHistogramMap_frame_0_1782638036028171",
+        "RawDataHistogramMap_frame_0_1782638081374317",
+        "RawDataHistogramMap_frame_0_1782638130384834"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782637572467274",
+        "RawDataHistogramMap_frame_0_1782637617262374",
+        "RawDataHistogramMap_frame_0_1782637658386729",
+        "RawDataHistogramMap_frame_0_1782637712733630",
+        "RawDataHistogramMap_frame_0_1782637763582938",
+        "RawDataHistogramMap_frame_0_1782637810390059",
+        "RawDataHistogramMap_frame_0_1782637855560693",
+        "RawDataHistogramMap_frame_0_1782637910086536",
+        "RawDataHistogramMap_frame_0_1782637959104443",
+        "RawDataHistogramMap_frame_0_1782638013441917",
+        "RawDataHistogramMap_frame_0_1782638060633664",
+        "RawDataHistogramMap_frame_0_1782638103961099",
+        "RawDataHistogramMap_frame_0_1782638173719569"
+      ],
+      "train_poses": "d6bf074e1e39fe91db86366e457d2feda8f917d37ea868dac4d4e1632605069c",
+      "test_poses": "55b2cb4e477c1e98271950a48addb78e8bcb2da6ebb188424ec04cdf22d75ebc",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_044": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782651095491605",
+        "RawDataHistogramMap_frame_0_1782651144140515",
+        "RawDataHistogramMap_frame_0_1782651179758726",
+        "RawDataHistogramMap_frame_0_1782651222897131",
+        "RawDataHistogramMap_frame_0_1782651269895821",
+        "RawDataHistogramMap_frame_0_1782651311195150",
+        "RawDataHistogramMap_frame_0_1782651352326640",
+        "RawDataHistogramMap_frame_0_1782651389778898",
+        "RawDataHistogramMap_frame_0_1782651444126068",
+        "RawDataHistogramMap_frame_0_1782651485420392",
+        "RawDataHistogramMap_frame_0_1782651530583102"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782651127247722",
+        "RawDataHistogramMap_frame_0_1782651161020044",
+        "RawDataHistogramMap_frame_0_1782651200315854",
+        "RawDataHistogramMap_frame_0_1782651245300125",
+        "RawDataHistogramMap_frame_0_1782651292298633",
+        "RawDataHistogramMap_frame_0_1782651331770098",
+        "RawDataHistogramMap_frame_0_1782651371057926",
+        "RawDataHistogramMap_frame_0_1782651414194933",
+        "RawDataHistogramMap_frame_0_1782651464871050",
+        "RawDataHistogramMap_frame_0_1782651508009640",
+        "RawDataHistogramMap_frame_0_1782651549320175"
+      ],
+      "train_poses": "c30716e206350a26a4359b1f890e395ed16316ca213f51c6a947bb466c9c7a20",
+      "test_poses": "46a20521cb9815934a44786cfae1409315adee9b6587480f154a5fc2551704c2",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_045": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782652692147612",
+        "RawDataHistogramMap_frame_0_1782652733442320",
+        "RawDataHistogramMap_frame_0_1782652769066337",
+        "RawDataHistogramMap_frame_0_1782652804682507",
+        "RawDataHistogramMap_frame_0_1782652842134413",
+        "RawDataHistogramMap_frame_0_1782652890969020",
+        "RawDataHistogramMap_frame_0_1782652930256846",
+        "RawDataHistogramMap_frame_0_1782652969733489",
+        "RawDataHistogramMap_frame_0_1782653014699526",
+        "RawDataHistogramMap_frame_0_1782653050499223",
+        "RawDataHistogramMap_frame_0_1782653089970731",
+        "RawDataHistogramMap_frame_0_1782653127606342",
+        "RawDataHistogramMap_frame_0_1782653172585450"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782652712704730",
+        "RawDataHistogramMap_frame_0_1782652750156790",
+        "RawDataHistogramMap_frame_0_1782652785948534",
+        "RawDataHistogramMap_frame_0_1782652823408483",
+        "RawDataHistogramMap_frame_0_1782652862696269",
+        "RawDataHistogramMap_frame_0_1782652911530778",
+        "RawDataHistogramMap_frame_0_1782652951002083",
+        "RawDataHistogramMap_frame_0_1782652992314752",
+        "RawDataHistogramMap_frame_0_1782653031597452",
+        "RawDataHistogramMap_frame_0_1782653069237791",
+        "RawDataHistogramMap_frame_0_1782653108880303",
+        "RawDataHistogramMap_frame_0_1782653151847913",
+        "RawDataHistogramMap_frame_0_1782653204351398"
+      ],
+      "train_poses": "69bb550898320661fd21bee05214815aa9fbd1ba75b0613447f5a6f16ef60b70",
+      "test_poses": "9ea292db4d817b61f9a62a7fec1fe5fae52ac00fa6e2c583f9c099a6c749045c",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_046": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782653844335283",
+        "RawDataHistogramMap_frame_0_1782653887853562",
+        "RawDataHistogramMap_frame_0_1782653927508650",
+        "RawDataHistogramMap_frame_0_1782653963308453",
+        "RawDataHistogramMap_frame_0_1782654000936144",
+        "RawDataHistogramMap_frame_0_1782654038763317",
+        "RawDataHistogramMap_frame_0_1782654076582244",
+        "RawDataHistogramMap_frame_0_1782654114223186",
+        "RawDataHistogramMap_frame_0_1782654157537028",
+        "RawDataHistogramMap_frame_0_1782654199028010",
+        "RawDataHistogramMap_frame_0_1782654236671591",
+        "RawDataHistogramMap_frame_0_1782654285689517",
+        "RawDataHistogramMap_frame_0_1782654325344564"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782653868936126",
+        "RawDataHistogramMap_frame_0_1782653908599113",
+        "RawDataHistogramMap_frame_0_1782653946234553",
+        "RawDataHistogramMap_frame_0_1782653980198478",
+        "RawDataHistogramMap_frame_0_1782654021686566",
+        "RawDataHistogramMap_frame_0_1782654057672824",
+        "RawDataHistogramMap_frame_0_1782654097327909",
+        "RawDataHistogramMap_frame_0_1782654133127745",
+        "RawDataHistogramMap_frame_0_1782654178290405",
+        "RawDataHistogramMap_frame_0_1782654217762022",
+        "RawDataHistogramMap_frame_0_1782654259258018",
+        "RawDataHistogramMap_frame_0_1782654304591361"
+      ],
+      "train_poses": "6d701a0a8694c68fd78002d2ce4572b18bdb0acdef99a7129a2f9399827b6bbd",
+      "test_poses": "5a2b288cbb79c76bc7428e102daa8f74d9249f35f0bc2a1d14f34a30c44ae891",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_047": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782718399445092",
+        "RawDataHistogramMap_frame_0_1782718434877355",
+        "RawDataHistogramMap_frame_0_1782718554569188",
+        "RawDataHistogramMap_frame_0_1782718618457931",
+        "RawDataHistogramMap_frame_0_1782718674642122",
+        "RawDataHistogramMap_frame_0_1782718717595554",
+        "RawDataHistogramMap_frame_0_1782718800034483",
+        "RawDataHistogramMap_frame_0_1782718860068082",
+        "RawDataHistogramMap_frame_0_1782718927633265",
+        "RawDataHistogramMap_frame_0_1782718968744384",
+        "RawDataHistogramMap_frame_0_1782719137829235",
+        "RawDataHistogramMap_frame_0_1782719212922001",
+        "RawDataHistogramMap_frame_0_1782719293512179",
+        "RawDataHistogramMap_frame_0_1782719340523280"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782718416338603",
+        "RawDataHistogramMap_frame_0_1782718492891559",
+        "RawDataHistogramMap_frame_0_1782718597720213",
+        "RawDataHistogramMap_frame_0_1782718657567328",
+        "RawDataHistogramMap_frame_0_1782718697033684",
+        "RawDataHistogramMap_frame_0_1782718770109760",
+        "RawDataHistogramMap_frame_0_1782718835642846",
+        "RawDataHistogramMap_frame_0_1782718880629976",
+        "RawDataHistogramMap_frame_0_1782718948182486",
+        "RawDataHistogramMap_frame_0_1782719000505161",
+        "RawDataHistogramMap_frame_0_1782719154731590",
+        "RawDataHistogramMap_frame_0_1782719237346730",
+        "RawDataHistogramMap_frame_0_1782719316101385"
+      ],
+      "train_poses": "d6d208f0d1ab549b24010dd2c9a3ad06846bd109dd90068b3c4913bd495515da",
+      "test_poses": "2965a9b842a1b7c45aed030fd03cf7a5fb6f176c5ede37b7351e9e7ff3c0b93b",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_048": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782720885098196",
+        "RawDataHistogramMap_frame_0_1782720933927797",
+        "RawDataHistogramMap_frame_0_1782720971372019",
+        "RawDataHistogramMap_frame_0_1782721038945561",
+        "RawDataHistogramMap_frame_0_1782721080239910",
+        "RawDataHistogramMap_frame_0_1782721119719360",
+        "RawDataHistogramMap_frame_0_1782721155335378",
+        "RawDataHistogramMap_frame_0_1782721191127243",
+        "RawDataHistogramMap_frame_0_1782721230606713",
+        "RawDataHistogramMap_frame_0_1782721270081072",
+        "RawDataHistogramMap_frame_0_1782721307705921",
+        "RawDataHistogramMap_frame_0_1782721343505592",
+        "RawDataHistogramMap_frame_0_1782721388851908"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782720909513277",
+        "RawDataHistogramMap_frame_0_1782720954481904",
+        "RawDataHistogramMap_frame_0_1782721014515290",
+        "RawDataHistogramMap_frame_0_1782721057670764",
+        "RawDataHistogramMap_frame_0_1782721100806923",
+        "RawDataHistogramMap_frame_0_1782721136609257",
+        "RawDataHistogramMap_frame_0_1782721172225520",
+        "RawDataHistogramMap_frame_0_1782721211697005",
+        "RawDataHistogramMap_frame_0_1782721249332719",
+        "RawDataHistogramMap_frame_0_1782721288804193",
+        "RawDataHistogramMap_frame_0_1782721326434867",
+        "RawDataHistogramMap_frame_0_1782721368117542"
+      ],
+      "train_poses": "7f28a253f4c88c3cc1bbb211828b50ba8fe6c7b2d00d64821a689517cb8dc742",
+      "test_poses": "95202832c46a1579f9ab23ac7dc222bfa656221db100e212e957a64ac7c99a82",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_049": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1782723077546460",
+        "RawDataHistogramMap_frame_0_1782723189714243",
+        "RawDataHistogramMap_frame_0_1782723255255331",
+        "RawDataHistogramMap_frame_0_1782723305550566",
+        "RawDataHistogramMap_frame_0_1782723348515346",
+        "RawDataHistogramMap_frame_0_1782723389458146",
+        "RawDataHistogramMap_frame_0_1782723477580753",
+        "RawDataHistogramMap_frame_0_1782723518704620",
+        "RawDataHistogramMap_frame_0_1782723563867279",
+        "RawDataHistogramMap_frame_0_1782723610674538",
+        "RawDataHistogramMap_frame_0_1782723651989596",
+        "RawDataHistogramMap_frame_0_1782723747822952",
+        "RawDataHistogramMap_frame_0_1782723790966356"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1782723170988284",
+        "RawDataHistogramMap_frame_0_1782723217803094",
+        "RawDataHistogramMap_frame_0_1782723287015878",
+        "RawDataHistogramMap_frame_0_1782723326112490",
+        "RawDataHistogramMap_frame_0_1782723370727431",
+        "RawDataHistogramMap_frame_0_1782723410208957",
+        "RawDataHistogramMap_frame_0_1782723498147297",
+        "RawDataHistogramMap_frame_0_1782723541278101",
+        "RawDataHistogramMap_frame_0_1782723586453372",
+        "RawDataHistogramMap_frame_0_1782723631427893",
+        "RawDataHistogramMap_frame_0_1782723729089116",
+        "RawDataHistogramMap_frame_0_1782723768384742"
+      ],
+      "train_poses": "5e49c1d7a20ce18c776e8b9d00bd5f053ff862e9b02da32264a91e5e9f350621",
+      "test_poses": "3074a00cd9ec62d57f1ae03853b092ca8f4e218f19bfe92c993ae4f89549c82b",
+      "calibration": {
+        "rays": "6da4778b427cf8b0956f1331d834afe9f1dcf2a4cc3d9ea6d7c647fb6ce19439",
+        "shift": "eb937b9426a0646fb2e0712ae055d20d2a3edab300e20a555042fd2201e53962"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "c008849b39a6f6238d20f36ae215f730c6e0e55711e7a6ce313694d2d912cc46"
+    },
+    "scene_050": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1772114053594996",
+        "RawDataHistogramMap_frame_0_1772114106775622",
+        "RawDataHistogramMap_frame_0_1772114161615525",
+        "RawDataHistogramMap_frame_0_1772114205449147",
+        "RawDataHistogramMap_frame_0_1772114260282914",
+        "RawDataHistogramMap_frame_0_1772114311631565",
+        "RawDataHistogramMap_frame_0_1772114364813623"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1772114077440392",
+        "RawDataHistogramMap_frame_0_1772114132458707",
+        "RawDataHistogramMap_frame_0_1772114181600292",
+        "RawDataHistogramMap_frame_0_1772114230933195",
+        "RawDataHistogramMap_frame_0_1772114286147255",
+        "RawDataHistogramMap_frame_0_1772114337301570",
+        "RawDataHistogramMap_frame_0_1772114399660395"
+      ],
+      "train_poses": "4d557d068add520fa4564b7844d18aac29bf805dbe286b54602b8b47ca95609b",
+      "test_poses": "b6ea804c9edf08c339d8a6841f97d499e1ed73c86f61c33eb144a97f0dd44f17",
+      "calibration": {
+        "rays": "4eb005162c08e7c12475102d5ac699ba2291d6d6731241bd2be959ca80f53f38",
+        "shift": "010f3baae63d9c10853506e348dd0538317ae8be8ec9b075a640a9db9137fa7d"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "6af59a695c11f141148581fecba0fe77f83d65ed7c307af9c036d7914ec02ed8"
+    },
+    "scene_051": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1772110706991828",
+        "RawDataHistogramMap_frame_0_1772110804373855",
+        "RawDataHistogramMap_frame_0_1772110955128140",
+        "RawDataHistogramMap_frame_0_1772111008495797",
+        "RawDataHistogramMap_frame_0_1772111061488862",
+        "RawDataHistogramMap_frame_0_1772111114668169",
+        "RawDataHistogramMap_frame_0_1772111177023932"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1772110760173108",
+        "RawDataHistogramMap_frame_0_1772110844724056",
+        "RawDataHistogramMap_frame_0_1772110982626419",
+        "RawDataHistogramMap_frame_0_1772111032141000",
+        "RawDataHistogramMap_frame_0_1772111090831846",
+        "RawDataHistogramMap_frame_0_1772111145845091",
+        "RawDataHistogramMap_frame_0_1772111204536200"
+      ],
+      "train_poses": "b75aa1581847b924b0c90598f04fbad8d902efad17cfd91fdbde31a613545d9e",
+      "test_poses": "0516de3f20d6ef339756a00bb9b4f7b40d3f37b5d975dcf44cb42c006a9c081f",
+      "calibration": {
+        "rays": "4eb005162c08e7c12475102d5ac699ba2291d6d6731241bd2be959ca80f53f38",
+        "shift": "010f3baae63d9c10853506e348dd0538317ae8be8ec9b075a640a9db9137fa7d"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "6af59a695c11f141148581fecba0fe77f83d65ed7c307af9c036d7914ec02ed8"
+    },
+    "scene_052": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1772608163302699",
+        "RawDataHistogramMap_frame_0_1772608214652856",
+        "RawDataHistogramMap_frame_0_1772608249492642",
+        "RawDataHistogramMap_frame_0_1772608295340970",
+        "RawDataHistogramMap_frame_0_1772608337715017",
+        "RawDataHistogramMap_frame_0_1772608378048620",
+        "RawDataHistogramMap_frame_0_1772608416746236",
+        "RawDataHistogramMap_frame_0_1772608464435328",
+        "RawDataHistogramMap_frame_0_1772608499462795",
+        "RawDataHistogramMap_frame_0_1772608548790939",
+        "RawDataHistogramMap_frame_0_1772608585657979",
+        "RawDataHistogramMap_frame_0_1772608622145451",
+        "RawDataHistogramMap_frame_0_1772608708531454",
+        "RawDataHistogramMap_frame_0_1772608754005475",
+        "RawDataHistogramMap_frame_0_1772608792709180",
+        "RawDataHistogramMap_frame_0_1772608833055876",
+        "RawDataHistogramMap_frame_0_1772608875045169",
+        "RawDataHistogramMap_frame_0_1772608919067280",
+        "RawDataHistogramMap_frame_0_1772608964729683",
+        "RawDataHistogramMap_frame_0_1772609029284164",
+        "RawDataHistogramMap_frame_0_1772609077333348"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1772608198152565",
+        "RawDataHistogramMap_frame_0_1772608232992109",
+        "RawDataHistogramMap_frame_0_1772608275361127",
+        "RawDataHistogramMap_frame_0_1772608317353286",
+        "RawDataHistogramMap_frame_0_1772608356041388",
+        "RawDataHistogramMap_frame_0_1772608396579065",
+        "RawDataHistogramMap_frame_0_1772608440769208",
+        "RawDataHistogramMap_frame_0_1772608482772758",
+        "RawDataHistogramMap_frame_0_1772608521475445",
+        "RawDataHistogramMap_frame_0_1772608569149705",
+        "RawDataHistogramMap_frame_0_1772608605645126",
+        "RawDataHistogramMap_frame_0_1772608692023404",
+        "RawDataHistogramMap_frame_0_1772608730543934",
+        "RawDataHistogramMap_frame_0_1772608774186608",
+        "RawDataHistogramMap_frame_0_1772608811048644",
+        "RawDataHistogramMap_frame_0_1772608856705811",
+        "RawDataHistogramMap_frame_0_1772608893206236",
+        "RawDataHistogramMap_frame_0_1772608941075993",
+        "RawDataHistogramMap_frame_0_1772608988935410",
+        "RawDataHistogramMap_frame_0_1772609055326060",
+        "RawDataHistogramMap_frame_0_1772609097319857"
+      ],
+      "train_poses": "c6b43f5fb888e824909f709dfe401340e3c7ca4bd33c4a459df687a04ce69940",
+      "test_poses": "e90a5f2ef0ce02e2de354683d958104426aaf689edda5b96da3e22cd2ee79739",
+      "calibration": {
+        "rays": "4eb005162c08e7c12475102d5ac699ba2291d6d6731241bd2be959ca80f53f38",
+        "shift": "010f3baae63d9c10853506e348dd0538317ae8be8ec9b075a640a9db9137fa7d"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "6af59a695c11f141148581fecba0fe77f83d65ed7c307af9c036d7914ec02ed8"
+    },
+    "scene_053": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1772609997230450",
+        "RawDataHistogramMap_frame_0_1772610035744768",
+        "RawDataHistogramMap_frame_0_1772610076464272",
+        "RawDataHistogramMap_frame_0_1772610113140251",
+        "RawDataHistogramMap_frame_0_1772610155137326",
+        "RawDataHistogramMap_frame_0_1772610188150979",
+        "RawDataHistogramMap_frame_0_1772610225016037",
+        "RawDataHistogramMap_frame_0_1772610285533008",
+        "RawDataHistogramMap_frame_0_1772610327525418",
+        "RawDataHistogramMap_frame_0_1772610369893911",
+        "RawDataHistogramMap_frame_0_1772610411883397",
+        "RawDataHistogramMap_frame_0_1772610452051602",
+        "RawDataHistogramMap_frame_0_1772610494593874"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1772610017406693",
+        "RawDataHistogramMap_frame_0_1772610056102784",
+        "RawDataHistogramMap_frame_0_1772610096632863",
+        "RawDataHistogramMap_frame_0_1772610134959033",
+        "RawDataHistogramMap_frame_0_1772610171642754",
+        "RawDataHistogramMap_frame_0_1772610206482521",
+        "RawDataHistogramMap_frame_0_1772610258023932",
+        "RawDataHistogramMap_frame_0_1772610307545459",
+        "RawDataHistogramMap_frame_0_1772610353202499",
+        "RawDataHistogramMap_frame_0_1772610391711777",
+        "RawDataHistogramMap_frame_0_1772610432057067",
+        "RawDataHistogramMap_frame_0_1772610476084113"
+      ],
+      "train_poses": "c41f51498005ef3846f586baacd43bf8935d67f9091c654a6dd30bbf3f1e8e2a",
+      "test_poses": "30d8643256b5b4d886b254d47b89a7b23777ff23c6459afebe38a2e8b9e67e70",
+      "calibration": {
+        "rays": "4eb005162c08e7c12475102d5ac699ba2291d6d6731241bd2be959ca80f53f38",
+        "shift": "010f3baae63d9c10853506e348dd0538317ae8be8ec9b075a640a9db9137fa7d"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "6af59a695c11f141148581fecba0fe77f83d65ed7c307af9c036d7914ec02ed8"
+    },
+    "scene_054": {
+      "train": [
+        "RawDataHistogramMap_frame_0_1772611601195866",
+        "RawDataHistogramMap_frame_0_1772611639532323",
+        "RawDataHistogramMap_frame_0_1772611672538796",
+        "RawDataHistogramMap_frame_0_1772611709405568",
+        "RawDataHistogramMap_frame_0_1772611744245505",
+        "RawDataHistogramMap_frame_0_1772611780924200",
+        "RawDataHistogramMap_frame_0_1772611822921629",
+        "RawDataHistogramMap_frame_0_1772611859416656",
+        "RawDataHistogramMap_frame_0_1772611903606875",
+        "RawDataHistogramMap_frame_0_1772611943770089",
+        "RawDataHistogramMap_frame_0_1772611980448796",
+        "RawDataHistogramMap_frame_0_1772612017494330",
+        "RawDataHistogramMap_frame_0_1772612056014773"
+      ],
+      "test": [
+        "RawDataHistogramMap_frame_0_1772611621185837",
+        "RawDataHistogramMap_frame_0_1772611655842124",
+        "RawDataHistogramMap_frame_0_1772611692711871",
+        "RawDataHistogramMap_frame_0_1772611729569415",
+        "RawDataHistogramMap_frame_0_1772611762395536",
+        "RawDataHistogramMap_frame_0_1772611799076938",
+        "RawDataHistogramMap_frame_0_1772611842906676",
+        "RawDataHistogramMap_frame_0_1772611883438587",
+        "RawDataHistogramMap_frame_0_1772611921959224",
+        "RawDataHistogramMap_frame_0_1772611962297847",
+        "RawDataHistogramMap_frame_0_1772611999162598",
+        "RawDataHistogramMap_frame_0_1772612034007573",
+        "RawDataHistogramMap_frame_0_1772612074165854"
+      ],
+      "train_poses": "4d9374122aea538749708aec6d2c0e0b95d001b2383d9c8c738934776e265f9e",
+      "test_poses": "c4a6a8724e2878ae669141fb0968222defbabc7805da653f9297fe831dd4e85e",
+      "calibration": {
+        "rays": "4eb005162c08e7c12475102d5ac699ba2291d6d6731241bd2be959ca80f53f38",
+        "shift": "010f3baae63d9c10853506e348dd0538317ae8be8ec9b075a640a9db9137fa7d"
+      },
+      "irf_sha256": "805ecc0fbe807531bbc278f56e708f2071a06e4930f2f269738fa651a6f758e1",
+      "offset_sha256": "6af59a695c11f141148581fecba0fe77f83d65ed7c307af9c036d7914ec02ed8"
+    }
+  }
+}

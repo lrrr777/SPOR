@@ -1,0 +1,163 @@
+﻿method,scene,source_version_status,training_config,max_steps,num_views,checkpoint_exists
+nerf,scene_001,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_001.ini,50001,6,True
+nerf,scene_002,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_002.ini,50001,14,True
+nerf,scene_003,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_003.ini,50001,11,True
+nerf,scene_004,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_004.ini,50001,10,True
+nerf,scene_005,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_005.ini,50001,13,True
+nerf,scene_006,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_006.ini,50001,14,True
+nerf,scene_007,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_007.ini,50001,11,True
+nerf,scene_008,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_008.ini,50001,11,True
+nerf,scene_009,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_009.ini,50001,11,True
+nerf,scene_010,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_010.ini,50001,12,True
+nerf,scene_011,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_011.ini,50001,10,True
+nerf,scene_012,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_012.ini,50001,11,True
+nerf,scene_013,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_013.ini,50001,10,True
+nerf,scene_014,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_014.ini,50001,12,True
+nerf,scene_015,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_015.ini,50001,12,True
+nerf,scene_016,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_016.ini,50001,13,True
+nerf,scene_017,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_017.ini,50001,12,True
+nerf,scene_018,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_018.ini,50001,13,True
+nerf,scene_019,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_019.ini,50001,12,True
+nerf,scene_020,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_020.ini,50001,12,True
+nerf,scene_021,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_021.ini,50001,12,True
+nerf,scene_022,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_022.ini,50001,14,True
+nerf,scene_023,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_023.ini,50001,13,True
+nerf,scene_024,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_024.ini,50001,13,True
+nerf,scene_025,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_025.ini,50001,14,True
+nerf,scene_026,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_026.ini,50001,12,True
+nerf,scene_027,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_027.ini,50001,11,True
+nerf,scene_028,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_028.ini,50001,11,True
+nerf,scene_029,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_029.ini,50001,13,True
+nerf,scene_030,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_030.ini,50001,13,True
+nerf,scene_031,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_031.ini,50001,12,True
+nerf,scene_032,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_032.ini,50001,12,True
+nerf,scene_033,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_033.ini,50001,15,True
+nerf,scene_034,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_034.ini,50001,13,True
+nerf,scene_035,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_035.ini,50001,11,True
+nerf,scene_036,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_036.ini,50001,11,True
+nerf,scene_037,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_037.ini,50001,12,True
+nerf,scene_038,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_038.ini,50001,13,True
+nerf,scene_039,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_039.ini,50001,12,True
+nerf,scene_040,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_040.ini,50001,12,True
+nerf,scene_041,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_041.ini,50001,11,True
+nerf,scene_042,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_042.ini,50001,12,True
+nerf,scene_043,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_043.ini,50001,13,True
+nerf,scene_044,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_044.ini,50001,11,True
+nerf,scene_045,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_045.ini,50001,13,True
+nerf,scene_046,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_046.ini,50001,13,True
+nerf,scene_047,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_047.ini,50001,14,True
+nerf,scene_048,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_048.ini,50001,13,True
+nerf,scene_049,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_049.ini,50001,13,True
+nerf,scene_050,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_050.ini,50001,7,True
+nerf,scene_051,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_051.ini,50001,7,True
+nerf,scene_052,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_052.ini,50001,21,True
+nerf,scene_053,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_053.ini,50001,13,True
+nerf,scene_054,"archived/current source snapshot, not certified per-run historical commit",configs/nerf/scene_054.ini,50001,13,True
+angelo,scene_001,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_001.yaml,50000,6,True
+angelo,scene_002,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_002.yaml,50000,14,True
+angelo,scene_003,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_003.yaml,50000,11,True
+angelo,scene_004,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_004.yaml,50000,10,True
+angelo,scene_005,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_005.yaml,50000,13,True
+angelo,scene_006,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_006.yaml,50000,14,True
+angelo,scene_007,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_007.yaml,50000,11,True
+angelo,scene_008,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_008.yaml,50000,11,True
+angelo,scene_009,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_009.yaml,50000,11,True
+angelo,scene_010,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_010.yaml,50000,12,True
+angelo,scene_011,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_011.yaml,50000,10,True
+angelo,scene_012,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_012.yaml,50000,11,True
+angelo,scene_013,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_013.yaml,50000,10,True
+angelo,scene_014,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_014.yaml,50000,12,True
+angelo,scene_015,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_015.yaml,50000,12,True
+angelo,scene_016,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_016.yaml,50000,13,True
+angelo,scene_017,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_017.yaml,50000,12,True
+angelo,scene_018,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_018.yaml,50000,13,True
+angelo,scene_019,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_019.yaml,50000,12,True
+angelo,scene_020,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_020.yaml,50000,12,True
+angelo,scene_021,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_021.yaml,50000,12,True
+angelo,scene_022,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_022.yaml,50000,14,True
+angelo,scene_023,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_023.yaml,50000,13,True
+angelo,scene_024,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_024.yaml,50000,13,True
+angelo,scene_025,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_025.yaml,50000,14,True
+angelo,scene_026,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_026.yaml,50000,12,True
+angelo,scene_027,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_027.yaml,50000,11,True
+angelo,scene_028,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_028.yaml,50000,11,True
+angelo,scene_029,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_029.yaml,50000,13,True
+angelo,scene_030,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_030.yaml,50000,13,True
+angelo,scene_031,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_031.yaml,50000,12,True
+angelo,scene_032,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_032.yaml,50000,12,True
+angelo,scene_033,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_033.yaml,50000,15,True
+angelo,scene_034,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_034.yaml,50000,13,True
+angelo,scene_035,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_035.yaml,50000,11,True
+angelo,scene_036,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_036.yaml,50000,11,True
+angelo,scene_037,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_037.yaml,50000,12,True
+angelo,scene_038,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_038.yaml,50000,13,True
+angelo,scene_039,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_039.yaml,50000,12,True
+angelo,scene_040,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_040.yaml,50000,12,True
+angelo,scene_041,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_041.yaml,50000,11,True
+angelo,scene_042,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_042.yaml,50000,12,True
+angelo,scene_043,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_043.yaml,50000,13,True
+angelo,scene_044,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_044.yaml,50000,11,True
+angelo,scene_045,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_045.yaml,50000,13,True
+angelo,scene_046,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_046.yaml,50000,13,True
+angelo,scene_047,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_047.yaml,50000,14,True
+angelo,scene_048,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_048.yaml,50000,13,True
+angelo,scene_049,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_049.yaml,50000,13,True
+angelo,scene_050,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_050.yaml,50000,7,True
+angelo,scene_051,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_051.yaml,50000,7,True
+angelo,scene_052,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_052.yaml,50000,21,True
+angelo,scene_053,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_053.yaml,50000,13,True
+angelo,scene_054,"archived/current source snapshot, not certified per-run historical commit",configs/angelo/scene_054.yaml,50000,13,True
+flying,scene_001,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_001.ini,50000,from split,True
+flying,scene_002,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_002.ini,50000,from split,True
+flying,scene_003,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_003.ini,50000,from split,True
+flying,scene_004,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_004.ini,50000,from split,True
+flying,scene_005,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_005.ini,50000,from split,True
+flying,scene_006,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_006.ini,50001,from split,True
+flying,scene_007,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_007.ini,50001,from split,True
+flying,scene_008,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_008.ini,50001,from split,True
+flying,scene_009,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_009.ini,50001,from split,True
+flying,scene_010,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_010.ini,50001,from split,True
+flying,scene_011,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_011.ini,50001,from split,True
+flying,scene_012,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_012.ini,50001,from split,True
+flying,scene_013,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_013.ini,50001,from split,True
+flying,scene_014,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_014.ini,50001,from split,True
+flying,scene_015,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_015.ini,50001,from split,True
+flying,scene_016,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_016.ini,50001,from split,True
+flying,scene_017,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_017.ini,50001,from split,True
+flying,scene_018,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_018.ini,50001,from split,True
+flying,scene_019,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_019.ini,50001,from split,True
+flying,scene_020,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_020.ini,50001,from split,True
+flying,scene_021,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_021.ini,50001,from split,True
+flying,scene_022,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_022.ini,50001,from split,True
+flying,scene_023,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_023.ini,50001,from split,True
+flying,scene_024,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_024.ini,50001,from split,True
+flying,scene_025,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_025.ini,50001,from split,True
+flying,scene_026,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_026.ini,50001,from split,True
+flying,scene_027,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_027.ini,50001,from split,True
+flying,scene_028,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_028.ini,50001,from split,True
+flying,scene_029,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_029.ini,50001,from split,True
+flying,scene_030,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_030.ini,50001,from split,True
+flying,scene_031,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_031.ini,50001,from split,True
+flying,scene_032,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_032.ini,50001,from split,True
+flying,scene_033,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_033.ini,50001,from split,True
+flying,scene_034,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_034.ini,50001,from split,True
+flying,scene_035,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_035.ini,50001,from split,True
+flying,scene_036,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_036.ini,50001,from split,True
+flying,scene_037,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_037.ini,50001,from split,True
+flying,scene_038,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_038.ini,50001,from split,True
+flying,scene_039,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_039.ini,50001,from split,True
+flying,scene_040,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_040.ini,50001,from split,True
+flying,scene_041,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_041.ini,50001,from split,True
+flying,scene_042,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_042.ini,50001,from split,True
+flying,scene_043,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_043.ini,50001,from split,True
+flying,scene_044,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_044.ini,50001,from split,True
+flying,scene_045,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_045.ini,50001,from split,True
+flying,scene_046,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_046.ini,50001,from split,True
+flying,scene_047,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_047.ini,50001,from split,True
+flying,scene_048,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_048.ini,50001,from split,True
+flying,scene_049,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_049.ini,50001,from split,True
+flying,scene_050,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_050.ini,50000,from split,True
+flying,scene_051,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_051.ini,50000,from split,True
+flying,scene_052,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_052.ini,50000,from split,True
+flying,scene_053,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_053.ini,50000,from split,True
+flying,scene_054,"archived/current source snapshot, not certified per-run historical commit",configs/flying/scene_054.ini,50000,from split,True

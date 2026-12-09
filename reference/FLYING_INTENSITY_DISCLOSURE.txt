@@ -1,0 +1,27 @@
+FLYING INTENSITY: PAPER-COMPAT FITTED MODE
+
+The retained main-table Flying with Photons intensity PSNR/SSIM/LPIPS are evaluated
+after a per-scene intensity transform fitted using held-out/test ground-truth
+intensity images. This is evaluation-time target fitting, not an independently
+calibrated radiometric response and not an unfitted prediction metric.
+
+Formula at the calibration stage:
+  calibrated = clip(scale * clip(prediction, 0, +inf)**exponent + bias, 0, 1)
+
+The original scene_power_scale procedure searches a saved exponent grid and fits
+a nonnegative scale, with bias fixed to zero. It selects the exponent by comparing
+gamma-display-domain errors on the valid test masks, equally over frames.
+The exact 54 retained exponent/scale/bias triples are provided in
+flying_test_fitted_intensity_calibration.csv. The original implementation is
+evaluation/reference_implementations/evaluate_intensity_split_groups.py.
+
+Names in reports must distinguish "paper-compat, test-GT-fitted" from "unfitted".
+Do not fit parameters without disclosure, call them training-only calibration,
+or describe the fitting as an official physical inverse-gamma operation.
+An unfitted evaluation may be added as a separate, clearly labelled result; it
+must not replace the retained paper row without updating the reported numbers.
+
+Separate legacy waveform convention: Hist.PSNR applies pred**2.2 to Flying's
+saved waveform before unit-area normalization. This is a historical metric
+compatibility rule, not proof of a physically correct inverse of training gamma=2.
+Top2/Livox geometry operate on saved waveforms as-is, without this transform.

@@ -1,0 +1,16 @@
+{
+  "release_id": "paper-v2-livox-20261208",
+  "annotation_group_CD_F": "legacy nearest-to-target Top2; target subset follows candidate-valid pixels; no voxel",
+  "annotation_group_depth_coverage": "semantic rear layer; pooled-pixel conditional error and coverage",
+  "Livox_group": "0.05m voxel/full target support; actual inverse projection; per-frame then per-scene macro",
+  "intensity_Flying": "test-GT-fitted scene_power_scale; exact saved fitted parameters supplied; NOT an unfitted physical gamma correction",
+  "intensity_PSNR": "valid pixels, not canvas",
+  "intensity_main_input_mask": "raw measured peak >=100 counts; offset <=10",
+  "intensity_main_normalization": "GT divided by per-scene training histogram maximum; predictions clipped to [0,1]; no independent test-max rescaling",
+  "annotation_depth_group_A_target_range_m": [0.1, 30.0],
+  "Hist_PSNR": "independently unit-area-normalized front SPL waveforms",
+  "DepthAnn_group_b": "annotation diagnostic, not Livox geometry",
+  "fresh_training_reproduction_verified": false,
+  "current_numeric_table_reference_cells": 63,
+  "training_code_is_not_equal_to_a_cache_aggregation_test": true
+}

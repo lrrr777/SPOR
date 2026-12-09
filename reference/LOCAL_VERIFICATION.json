@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "saved_metric_aggregation": {
+    "status": "PASS",
+    "matched_cells": 63,
+    "applicable_cells": 63,
+    "verification_level": "saved-metric aggregation, not fresh model execution",
+    "fresh_training_or_inference_verified": false
+  },
+  "config_parser_check": {
+    "status": "PASS",
+    "configs_parsed": 162,
+    "GPU_used": false,
+    "training_started": false
+  },
+  "metric_edge_cases": {
+    "row_kernel_exact_regression": true,
+    "rear_selection_not_closest_GT": true,
+    "empty_prediction_policy": true
+  },
+  "Flying_fitted_transform": {
+    "fitted_stage_exact_comparisons": 54,
+    "full_intensity_pipeline_replayed": false
+  },
+  "packaging_smoke_test": {
+    "dry_run_has_no_output": true,
+    "zip_round_trip": true,
+    "source_sha256": true,
+    "overwrite_refused": true
+  },
+  "fresh_training_verified": false,
+  "checkpoint_export_replayed": false,
+  "complete_fresh_intensity_pipeline_verified": false,
+  "downloaded_data_workflow_tests": {
+    "status": "PASS",
+    "tests": 20,
+    "real_GPU_training_started": false
+  }
+}
