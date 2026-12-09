@@ -1,0 +1,207 @@
+name: transient-neuralangelo-spadis-scene046-offsetcorrected-original50k
+tag: scene046-offsetcorrected-original-50000step
+seed: 42
+dataset:
+  name: captured_dataset_ours
+  scene: scene046
+  root_dir: __DATA_ROOT__/runtime/prepared_spadis/scene_046/poses
+  num_views: 13
+  gamma: false
+  intrinsics: __DATA_ROOT__/runtime/prepared_spadis/scene_046/intrinsics_opencv_offsetminus_global2.npy
+  measurement_root: __DATA_ROOT__/runtime/prepared_spadis/scene_046/measurements
+  data_exts: .npz,.txt,.pt,.h5,.hdf5
+  source_img_shape:
+  - 192
+  - 256
+  n_bins: 672
+  bin_width_s: 7.5e-10
+  bin_width_s_loader: null
+  exposure_time: 0.2248443435
+  irf_path: __DATA_ROOT__/runtime/prepared_spadis/scene_046/IRF.csv
+  irf_column: irf_norm
+  irf_half_window: 50
+  no_irf_reverse: false
+  apply_shift: true
+  strict_n_bins: true
+  transforms_dir: __DATA_ROOT__/runtime/prepared_spadis/scene_046/poses
+  rfilter_sigma: 0.15
+  sample_as_per_distribution: false
+  meas_peak_min: 40.0
+  invalid_mask_path: __DATA_ROOT__/runtime/prepared_spadis/scene_046/offset.txt
+  invalid_mask_invalid_gt: 10.0
+  img_wh:
+  - 256
+  - 192
+  img_downscale: 1
+  near_plane: 0.1
+  far_plane: 28.0
+  train_split: train
+  val_split: test
+  test_split: test
+  test_no: 2
+  var_increase: 1
+  photon_level: 0
+  use_bkgd_masking: false
+  num_workers: 0
+  pin_memory: true
+model:
+  name: captured-neus
+  radius: 0.4
+  scene_aabb:
+  - -0.41140733563464604
+  - -1.3688429792969674
+  - -1.4237671920696136
+  - 12.556989695122928
+  - 7.5146996482267925
+  - 4.0937176816202765
+  num_samples_per_ray: 4096
+  train_num_rays: 512
+  max_train_num_rays: 8192
+  grid_prune: true
+  grid_prune_occ_thre: 0.001
+  grid_prune_occ_thre_warmup: 0.01
+  grid_prune_occ_thre_warmup_steps: 2000
+  multi_ray_shooting: false
+  dynamic_ray_sampling: false
+  batch_image_sampling: true
+  use_transient_depth: true
+  use_reg_nerf: false
+  use_regnerf_viz: true
+  train_patch_size: 8
+  sparse_rays_size: 0
+  bounding_form: sphere
+  sample_boundary: true
+  write_poses: false
+  randomized: true
+  ray_chunk: 1024
+  cos_anneal_end: 50000
+  learned_background: false
+  background_color: black
+  variance:
+    init_val: 0.3
+    modulate: false
+  geometry:
+    name: volume-sdf
+    radius: 0.4
+    feature_dim: 16
+    grad_type: finite_difference
+    finite_difference_eps: progressive
+    isosurface:
+      method: mc
+      resolution: 512
+      chunk: 2097152
+      threshold: 0.0
+    xyz_encoding_config:
+      otype: ProgressiveBandHashGrid
+      n_levels: 16
+      n_features_per_level: 2
+      log2_hashmap_size: 19
+      base_resolution: 32
+      per_level_scale: 1.3195079107728942
+      include_xyz: true
+      start_level: 4
+      start_step: 0
+      update_steps: 5000
+    mlp_network_config:
+      otype: VanillaMLP
+      activation: ReLU
+      output_activation: none
+      n_neurons: 64
+      n_hidden_layers: 1
+      sphere_init: true
+      sphere_init_radius: 0.5
+      weight_norm: true
+  texture:
+    name: volume-radiance
+    input_feature_dim: 19
+    dir_encoding_config:
+      otype: SphericalHarmonics
+      degree: 4
+    mlp_network_config:
+      otype: FullyFusedMLP
+      activation: ReLU
+      output_activation: none
+      n_neurons: 64
+      n_hidden_layers: 2
+    color_activation: softplus
+  debug_forward_timing: false
+system:
+  name: captured-neus-system
+  depth_from_transient_peak_for_losses: true
+  save_train_full_view_vis: false
+  train_full_view_vis_every_n_steps: 1000
+  train_full_view_vis_view_index: 0
+  loss:
+    lambda_rgb_l1: 1.0
+    lambda_space_carving: 0.0
+    lambda_integrated_l1: 0.007
+    lambda_mask: 0.0
+    lambda_eikonal: 1.0e-05
+    lambda_eikonal_patch: 0.0
+    lambda_curvature: 0.0
+    lambda_surface: 0.0
+    lambda_normal: 0.0
+    lambda_distortion: 0.0
+    lambda_opaque: 0.0
+    lambda_depth_smoothness: 0.0
+    lambda_transient_noise: 0.0
+    lambda_argmax_consistency: 0.0
+    lambda_regnerf_sparse_depth_variance: 0.0
+    lambda_regnerf_depth_variance: 0.03
+    lambda_depth_variance: 0.0
+    lambda_sparsity: 0.0001
+    sparsity_scale: 100.0
+  optimizer:
+    name: AdamW
+    args:
+      lr: 0.001
+      betas:
+      - 0.9
+      - 0.99
+      eps: 1.0e-15
+    params:
+      geometry:
+        lr: 0.01
+      texture:
+        lr: 0.01
+      variance:
+        lr: 0.001
+  warmup_steps: 5000
+  scheduler:
+    name: SequentialLR
+    interval: step
+    milestones:
+    - 5000
+    schedulers:
+    - name: LinearLR
+      args:
+        start_factor: 0.01
+        end_factor: 1.0
+        total_iters: 5000
+    - name: ExponentialLR
+      args:
+        gamma: 0.9999488327514662
+  debug_step_timing: false
+checkpoint:
+  save_top_k: -1
+  every_n_train_steps: 10000
+export:
+  chunk_size: 2097152
+  export_vertex_color: false
+trainer:
+  max_steps: 50000
+  log_every_n_steps: 100
+  num_sanity_val_steps: 0
+  val_check_interval: 50000000
+  limit_train_batches: 1.0
+  limit_val_batches: 3
+  enable_progress_bar: true
+  precision: 16
+  progress_refresh_rate: 100
+test_after_train: false
+trial_name: scene046-offsetcorrected-original-50000step@20260724-150414
+exp_dir: __OUTPUT_ROOT__/angelo/scene_046/exp_dir
+save_dir: __OUTPUT_ROOT__/angelo/scene_046/save_dir
+ckpt_dir: __OUTPUT_ROOT__/angelo/scene_046/ckpt_dir
+code_dir: __OUTPUT_ROOT__/angelo/scene_046/code_dir
+config_dir: __OUTPUT_ROOT__/angelo/scene_046/config_dir
