@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+runtime/
+outputs/
+results*/
+predictions/
+checkpoints/
+*.pth
+*.ckpt
+*.pt
+.env
+private_audit/
